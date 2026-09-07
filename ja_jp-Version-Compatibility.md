@@ -1,29 +1,29 @@
 # 🧭 バージョン互換性
 
-| Technical Parameter | Specification |
+| 技術パラメータ | 仕様要件 |
 | :--- | :--- |
-| **Minecraft Release Era** | **Modern Sovereign Era (`MC 26.2+`)** |
-| **Target Version Dependency** | `minecraft: >=26.2-` (Open-Ended Forward Compatible) |
+| **Minecraft リリース時代** | **モダン主権時代 (`MC 26.2+`)** |
+| **対象バージョン依存関係** | `minecraft: >=26.2-` (オープンエンド前方互換) |
 | **Fabric Loader Requirement** | `fabricloader: >=0.16.9` |
-| **Java Development Kit** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
-| **Runtime Dependencies** | **Zero Runtime Dependencies** (Fabric API NOT required) |
-| **Build Tooling** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
-| **Active Version Policy** | **1 JAR for 1 Version** (Current active release focus) |
+| **Java 開発キット** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
+| **実行時依存関係** | **実行時依存関係なし** (Fabric API 不要) |
+| **ビルドツール** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
+| **アクティブバージョン方針** | **1 JAR 1 Version 原則** (現在のアクティブリリースに集中) |
 
 ---
 
-## 📌 Sovereign Era Version Policy
+## 📌 主権時代のバージョン管理方針
 
-Vanilla Outsider: Bed Chat Hider adheres strictly to the **1 JAR for 1 Version** development standard:
-* Active development and bug fixes are focused exclusively on the latest target release drop (`Minecraft 26.2+`).
-* When a major new annual drop is released (e.g. 26.3), the older version branch is cleanly archived without legacy backport cycles.
-* Thanks to open-ended bounds (`>=26.2-`), compatible point releases run seamlessly without requiring artificial mod updates.
+Vanilla Outsider: Bed Chat Hider は開発標準 **1 JAR 1 Version 原則** を厳格に遵守します：
+* アクティブな開発とバグ修正は最新ターゲットリリース (`Minecraft 26.2+`) に特化しています。
+* 年次のメジャーアップデート（26.3 など）がリリースされた場合、古いバージョンブランチはバックポートを行わずにアーカイブされます。
+* オープンエンドの境界 (`>=26.2-`) により、互換性のあるマイナーリリースでも不要なアップデートを待たずにシームレスに動作します。
 
 ---
 
 ## 🛡️ ModVersionGuard Architecture
 
-To protect world saves and guarantee crash-free startup, Bed Chat Hider includes zero-dependency runtime class verification:
+ワールドセーブを保護し、クラッシュのない起動を保証するため、Bed Chat Hider は外部依存関係のない実行時クラス検証を備えています：
 
 ```
                   [ Game Launch / Mod Init ]
@@ -50,13 +50,13 @@ To protect world saves and guarantee crash-free startup, Bed Chat Hider includes
 ModVersionGuard.checkClass("Bed Chat Hider", "net.minecraft.client.gui.screens.ChatScreen");
 ```
 
-If an incompatible game runtime is detected, execution halts safely with an explicit ASCII diagnostic banner rather than causing silent chunk corruption or cryptic bytecode crashes.
+互換性のないゲーム実行環境が検出された場合、不可解なクラッシュを防ぐため、わかりやすい ASCII 診断バナーを表示して安全に停止します。
 
 ---
 
 ## 📊 Compatibility Matrix
 
-| Minecraft Version | Mod Release | Fabric Loader | Java Target | Fabric API Runtime | Support Status |
+| Minecraft バージョン | Mod リリース | Fabric Loader | ターゲット Java | 実行時 Fabric API | サポート状態 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **26.2** | `1.0.4+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟢 **Active / Supported** |
 | **26.2** | `1.0.3+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟡 Archived |
@@ -66,4 +66,4 @@ If an incompatible game runtime is detected, execution halts safely with an expl
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ゼロ依存アーキテクチャ|ja_jp-Zero-Dependency-Design]] | [[開発環境のセットアップとビルド|ja_jp-Developer-Setup-and-Building]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ゼロ依存アーキテクチャ|ja_jp-Zero-Dependency-Design]] | [[開発環境のセットアップとビルド|ja_jp-Developer-Setup-and-Building]]

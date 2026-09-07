@@ -1,39 +1,39 @@
 # 🌌 與 True Sleep 的視覺協同
 
-| Parameter | Technical Details |
+| 參數 | 技術規格 |
 | :--- | :--- |
-| **Companion Mod** | **Vanilla Outsider: True Sleep** |
-| **Mod Synergy Type** | Celestial Visual De-cluttering & Time-Lapse Panorama |
-| **Platform Link** | [True Sleep on Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
-| **Sidedness** | Client-Only (Bed Chat Hider) + Server/Client (True Sleep) |
+| **協同模組** | **Vanilla Outsider: True Sleep** |
+| **模組協同類型** | 天體視覺淨化與全景縮時攝影 |
+| **平台連結** | [Modrinth 上的 True Sleep](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
+| **端側屬性** | 僅客戶端 (Bed Chat Hider) + 雙端通用 (True Sleep) |
 
 ---
 
-## 🌟 The Vision of Vanilla Outsider Sleeping
+## 🌟 Vanilla Outsider 的睡眠美學願景
 
-In Vanilla Minecraft, sleeping instantly fast-forwards the world while dimming the screen with a heavy black vignette and cluttering the view with the chat log and command input box.
+在原版 Minecraft 中，睡眠會瞬間快進世界時間，同時用厚重的黑色漸暈壓暗螢幕，並讓聊天記錄和指令輸入框遮擋視野。
 
-When combining **Bed Chat Hider** with **True Sleep**:
-1. **True Sleep** accelerates time smoothly, simulating real astronomical celestial movement (sun setting, stars rotating, moon tracking across the sky, rain clouds rolling past).
-2. **Bed Chat Hider** clears the chat overlay, providing an uninterrupted cinematic window into the nighttime world!
+當將 **Bed Chat Hider** 與 **True Sleep** 結合使用時：
+1. **True Sleep** 平滑加速時間，模擬真實天體物理運動（夕陽西下、繁星旋轉、明月升沉、雨雲飄移）。
+2. **Bed Chat Hider** 清除聊天圖層遮擋，為靜謐的黑夜世界提供毫無阻礙的電影級全景之窗！
 
 ---
 
-## 🖼️ Comparative Sleep Experience
+## 🖼️ 睡眠視覺體驗對比
 
-| Configuration | Sleep Visual Appearance | Chat Visibility | Aesthetic Quality |
+| 設定方案 | 睡眠視覺呈現 | 聊天框可見性 | 美學品質 |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Minecraft** | Black vignette fade, static freeze | Chat box visible | Standard Functional |
-| **Bed Chat Hider (Alone)** | Black vignette fade, static freeze | **Chat box hidden** | Clean Functional |
-| **Bed Chat Hider + True Sleep** | **Crystal clear sky, live time-lapse** | **Chat box hidden** | 🌟 **Cinematic Masterpiece** |
+| **原版 Minecraft** | 黑色暈影漸隱，畫面凍結 | 聊天框可見 | 標準基礎功能 |
+| **單裝 Bed Chat Hider** | 黑色暈影漸隱，畫面凍結 | **聊天框隱藏** | 純淨實用 |
+| **Bed Chat Hider + True Sleep** | **晶瑩透徹夜空，即時縮時攝影** | **聊天框隱藏** | 🌟 **電影級沉浸傑作** |
 
 ---
 
 ## 📸 Media Comparison
 
-* **With True Sleep & Chat Hidden**: Complete clarity of the nighttime sky and landscape.
-* **Without True Sleep & Chat Hidden**: Clean vanilla dark sleep background with zero chat obstruction.
+* **配合 True Sleep 且隱藏聊天框**：夜空與地形全貌一覽無遺，沉浸感極強。
+* **不帶 True Sleep 僅隱藏聊天框**：純淨的原版暗色睡眠背景，毫無文字遮擋。
 
 ---
 
-*Related Pages*: [[首頁面板|zh_tw-Home]] | [[睡眠界面佈局與座標計算|zh_tw-Bed-Screen-UI-and-Layout]] | [[效能開銷與渲染最佳化|zh_tw-Performance-and-Rendering]]
+*相關頁面*: [[首頁面板|zh_tw-Home]] | [[睡眠界面佈局與座標計算|zh_tw-Bed-Screen-UI-and-Layout]] | [[效能開銷與渲染最佳化|zh_tw-Performance-and-Rendering]]

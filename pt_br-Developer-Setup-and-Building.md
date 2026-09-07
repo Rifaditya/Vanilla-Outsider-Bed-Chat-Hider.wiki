@@ -1,9 +1,9 @@
 # 🛠️ Configuração de Desenvolvedor e Compilação
 
-| Parameter | Technical Details |
+| Parâmetro | Detalhes técnicos |
 | :--- | :--- |
-| **Target Java Version** | `Java 25` (Hotspot JDK 25) |
-| **Build Automation** | Gradle 9.3+ with Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
+| **Versão Java de destino** | `Java 25` (Hotspot JDK 25) |
+| **Automação de compilação** | Gradle 9.3+ com Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
 | **Minecraft Target** | `26.2` |
 | **Fabric Loader** | `0.19.3` |
 | **Fabric API (Build)** | `0.152.2+26.2` |
@@ -14,32 +14,32 @@
 ## 🚀 Step-by-Step Environment Setup
 
 ### 1. Prerequisites
-* Install **JDK 25** (e.g. Eclipse Adoptium Temurin 25).
+* Instale o **JDK 25** (por exemplo, Eclipse Adoptium Temurin 25).
 * Configure `gradle.properties`:
   ```properties
   org.gradle.java.home=C:/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot
   ```
 
-### 2. Cloning the Repository
+### 2. Clonando o repositório
 ```bash
 git clone https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider.git
 cd Vanilla-Outsider-Bed-Chat-Hider
 ```
 
-### 3. Compiling the Release JAR
+### 3. Compilando o JAR de lançamento
 ```bash
 ./gradlew build --no-daemon
 ```
-The compiled output JAR will be generated at `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
+O arquivo JAR de saída compilado será gerado em `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
 
-### 4. Running the Development Client
+### 4. Executando o cliente de desenvolvimento
 ```bash
 ./gradlew runClient --no-daemon
 ```
 
 ---
 
-## 📁 Source Code Directory Structure
+## 📁 Estrutura de diretórios do código-fonte
 
 ```
 Vanilla-Outsider-Bed-Chat-Hider/
@@ -66,4 +66,4 @@ Vanilla-Outsider-Bed-Chat-Hider/
 
 ---
 
-*Related Pages*: [[Início|pt_br-Home]] | [[Arquitetura e Análise de Mixins|pt_br-Architecture-and-Mixins]] | [[Compatibilidade de Versões|pt_br-Version-Compatibility]]
+*Páginas relacionadas*: [[Início|pt_br-Home]] | [[Arquitetura e Análise de Mixins|pt_br-Architecture-and-Mixins]] | [[Compatibilidade de Versões|pt_br-Version-Compatibility]]

@@ -1,6 +1,6 @@
 # 🧩 アーキテクチャとMixin詳細
 
-| Parameter | Technical Details |
+| パラメータ | 技術的仕様 |
 | :--- | :--- |
 | **Root Package** | `net.vanillaoutsider.bedchathider` |
 | **Mixin Configuration** | `vanilla-outsider-bed-chat-hider.mixins.json` |
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Class Architecture Overview
+## 🏛️ クラスアーキテクチャ概要
 
 ```
                         [ BedChatHiderClient ]
@@ -21,36 +21,36 @@
        (Widget & Layout Injection)        (Input & Render Gating)
                   │                               │
                   ▼                               ▼
-     Reposition 'Leave Bed' &             Bypass chat rendering,
-     Inject 'Hide Chat' Button            keys, clicks, and scroll
+     「ベッドから出る」位置変更と「チャット非表示」ボタン追加        チャット描画・キー・クリック・スクロールのバイパス
+     
 ```
 
 ---
 
-## 🔍 Detailed Mixin Injection Inventory
+## 🔍 Mixin 注入インベントリ詳細
 
 ### 1. `InBedChatScreenMixin` (`InBedChatScreen.class`)
-* **Target Method**: `init()`
-* **Injection Point**: `@At("TAIL")`
-* **Actions**:
-  - Resizes `leaveBedButton` from $200\text{px}$ to $98\text{px}$ at $X = W/2 - 100$.
-  - Adds toggle `Button` of $98\text{px}$ at $X = W/2 + 2, Y = H - 40$.
-  - Synchronizes `input` visibility and focus state via `bedchathider$updateChatState()`.
+* **対象メソッド**: `init()`
+* **注入ポイント**: `@At("TAIL")`
+* **実行処理**:
+  - `leaveBedButton` の幅を $200\text{px}$ から $98\text{px}$ に変更し、$X = W/2 - 100$ に配置。
+  - $X = W/2 + 2, Y = H - 40$ に $98\text{px}$ のトグル `Button` を追加。
+  - `bedchathider$updateChatState()` を介して `input` の可視性とフォーカス状態を同期。
 
 ### 2. `ChatScreenMixin` (`ChatScreen.class`)
-* **Target Method 1**: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
+* **対象メソッド** 1: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
   - `@At("HEAD")`, `cancellable = true`
-  - When `hideChat` is true on `InBedChatScreen`: calls `super.extractRenderState` and cancels `ChatScreen` rendering.
-* **Target Method 2**: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
+  - `InBedChatScreen` で `hideChat` が true の場合：`super.extractRenderState` を呼び出し、`ChatScreen` の描画をキャンセル。
+* **対象メソッド** 2: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.keyPressed(event)` to disable chat typing and arrow navigation.
-* **Target Method 3**: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
+  - `super.keyPressed(event)` に再ルーティングし、チャット入力と矢印キーナビゲーションを無効化。
+* **対象メソッド** 3: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseClicked(event, doubleClick)` to disable clicking chat URLs.
-* **Target Method 4**: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
+  - `super.mouseClicked(event, doubleClick)` に再ルーティングし、チャット URL クリックを無効化。
+* **対象メソッド** 4: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseScrolled(x, y, scrollX, scrollY)` to disable log scrolling.
+  - `super.mouseScrolled(x, y, scrollX, scrollY)` に再ルーティングし、ログのスクロールを無効化。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[チャット表示と入力ブロック|ja_jp-Chat-Visibility-and-Input-Blocking]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[チャット表示と入力ブロック|ja_jp-Chat-Visibility-and-Input-Blocking]]

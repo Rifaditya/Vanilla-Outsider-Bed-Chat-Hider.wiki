@@ -1,20 +1,20 @@
 # 💬 명령어 및 설계 정책
 
-| Parameter | Policy & Scope |
+| 매개변수 | 정책 및 적용 범위 |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **명령어 시스템** | `0`개 Brigadier 명령어 등록됨 |
+| **사용자 상호작용** | 침대 화면 그래픽 버튼 직접 조작 (`ButtonBuilder`) |
+| **필요한 관리자 권한** | 없음 (`Level 0` - 일반 클라이언트 플레이어) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 비등록 정책 및 설계 범위
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider는 어떠한 슬래시 명령어(`/bedchathider` 등)도 등록하지 않습니다:
+* 명령어는 키보드 타이핑이 필요하며, 수면 중 채팅이 숨겨져 있을 때에는 의도적으로 비활성화됩니다.
+* 모든 상호작용은 침대 화면의 그래픽 버튼(**채팅 숨기기** / **채팅 표시**)을 통해 원활하게 처리됩니다.
+* 명령어를 등록하지 않으므로 클라이언트 자동 완성 트리가 깔끔하게 유지되고 패킷 오버헤드가 방지됩니다.
 
 ---
 
-*Related Pages*: [[홈|ko_kr-Home]] | [[게임 규칙 (GameRules)|ko_kr-GameRules]] | [[침대 화면 UI 및 레이아웃|ko_kr-Bed-Screen-UI-and-Layout]]
+*관련 페이지*: [[홈|ko_kr-Home]] | [[게임 규칙 (GameRules)|ko_kr-GameRules]] | [[침대 화면 UI 및 레이아웃|ko_kr-Bed-Screen-UI-and-Layout]]

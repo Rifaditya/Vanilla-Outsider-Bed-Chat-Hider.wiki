@@ -1,6 +1,6 @@
 # 🛡️ チャット表示と入力ブロック
 
-| Parameter | Technical Details |
+| パラメータ | 技術的仕様 |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`ChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/ChatScreenMixin.java) |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔄 State Machine Lifecycle
+## 🔄 ステートマシンのライフサイクル
 
 ```
                  [ User Clicks 'Hide Chat' ]
@@ -32,20 +32,20 @@
 
 ---
 
-## 🛡️ 4-Point Input Interception Breakdown
+## 🛡️ 4点入力インターセプト機構の詳細
 
-When chat is hidden, `ChatScreenMixin` intercepts 4 critical input pathways to prevent background ghost typing or accidental link clicking:
+チャットが非表示の場合、`ChatScreenMixin` は 4 つの重要な入力経路をインターセプトし、バックグラウンドでの誤入力やリンクの誤クリックを防止します：
 
-| Intercepted Method | Vanilla Behavior | Bed Chat Hider Action (When Hidden) | Result |
+| インターセプトメソッド | バニラの挙動 | 非表示時の動作 | 結果 |
 | :--- | :--- | :--- | :--- |
-| `extractRenderState` | Renders chat background, history text, and command suggestions. | Invokes `super.extractRenderState` and executes `ci.cancel()`. | Chat text and background box are completely invisible. |
-| `keyPressed` | Types characters into `input`, autocompletes commands, cycles history. | Returns `cir.setReturnValue(super.keyPressed(event))`. | Typing and arrow cycling are disabled; `Escape` closes screen normally. |
-| `mouseClicked` | Clicks chat text URLs, suggestions, or chat log selection. | Returns `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Chat selection disabled; GUI buttons (`Leave Bed`, `Show Chat`) work cleanly. |
-| `mouseScrolled` | Scrolls chat log history up and down. | Returns `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Log scrolling disabled; screen remains static. |
+| `extractRenderState` | チャット背景、履歴テキスト、コマンド候補を描画します。 | `super.extractRenderState` を呼び出し `ci.cancel()` を実行します。 | チャットテキストと背景ボックスが完全に不可視になります。 |
+| `keyPressed` | `input` に文字を入力し、コマンド補全や履歴切替を行います。 | `cir.setReturnValue(super.keyPressed(event))` を返します。 | 入力と矢印キー操作が無効化されます。`Escape` は通常通り画面を閉じます。 |
+| `mouseClicked` | チャットの URL、候補、ログ選択をクリックします。 | `cir.setReturnValue(super.mouseClicked(event, doubleClick))` を返します。 | チャット選択は無効化され、GUI ボタン（`ベッドから出る`、`チャット表示`）のみ正常動作します。 |
+| `mouseScrolled` | チャットログの履歴を上下にスクロールします。 | `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))` を返します。 | ログのスクロールは無効化され、画面は静止したままになります。 |
 
 ---
 
-## 💻 Source Code Verification
+## 💻 ソースコードの検証と確認
 
 ```java
 // Sourced from ChatScreenMixin.java
@@ -67,4 +67,4 @@ private void onKeyPressed(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]]

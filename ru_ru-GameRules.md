@@ -1,21 +1,21 @@
 # 📜 Игровые правила (GameRules)
 
-| Parameter | Policy & Scope |
+| Параметр | Политика и область |
 | :--- | :--- |
 | **Mod Category** | **Pure Client-Side Quality-of-Life Mod** |
-| **Registered Custom GameRules** | `0` (Zero server-side rules) |
-| **Server Interaction** | None (Client-local UI modification only) |
-| **Multiplayer Compatibility** | Fully compatible with 100% vanilla and modded servers |
+| **Зарегистрировано GameRules** | `0` (ноль правил на стороне сервера) |
+| **Взаимодействие с сервером** | Отсутствует (только локальное изменение интерфейса) |
+| **Сетевая совместимость** | Полная совместимость со 100% ванильными и модифицированными серверами |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Политика отсутствия и область проектирования
 
-Bed Chat Hider intentionally registers **no custom GameRules**:
-* The mod operates purely inside the client's screen renderer (`InBedChatScreen` and `ChatScreen`).
-* Server gameplay rules regarding sleeping (such as `playersSleepingPercentage` or `doDaylightCycle`) remain 100% untouched and function normally.
-* Players can connect to any vanilla or modded dedicated server with Bed Chat Hider installed on their client without needing server-side support or permissions.
+Bed Chat Hider намеренно **не регистрирует пользовательских GameRules**:
+* Мод работает исключительно внутри клиентского рендерера экранов (`InBedChatScreen` и `ChatScreen`).
+* Правила игрового процесса сервера, касающиеся сна (например, `playersSleepingPercentage` или `doDaylightCycle`), остаются на 100% нетронутыми и работают нормально.
+* Игроки могут подключаться к любому ванильному или модифицированному выделенному серверу с установленным на клиенте Bed Chat Hider без необходимости поддержки сервера или разрешений.
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Команды и политика отсутствия|ru_ru-Commands]] | [[Конфигурация и настройки|ru_ru-Configuration]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Команды и политика отсутствия|ru_ru-Commands]] | [[Конфигурация и настройки|ru_ru-Configuration]]

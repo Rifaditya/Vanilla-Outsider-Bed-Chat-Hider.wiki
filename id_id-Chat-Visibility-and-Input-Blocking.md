@@ -1,6 +1,6 @@
 # 🛡️ Visibilitas Obrolan & Pemblokiran Input
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`ChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/ChatScreenMixin.java) |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔄 State Machine Lifecycle
+## 🔄 Siklus Hidup Mesin Status
 
 ```
                  [ User Clicks 'Hide Chat' ]
@@ -32,20 +32,20 @@
 
 ---
 
-## 🛡️ 4-Point Input Interception Breakdown
+## 🛡️ Uraian Intersepsi Input 4 Titik
 
-When chat is hidden, `ChatScreenMixin` intercepts 4 critical input pathways to prevent background ghost typing or accidental link clicking:
+Saat obrolan disembunyikan, `ChatScreenMixin` mengintersepsi 4 jalur input penting untuk mencegah pengetikan hantu di latar belakang atau klik tautan yang tidak disengaja:
 
-| Intercepted Method | Vanilla Behavior | Bed Chat Hider Action (When Hidden) | Result |
+| Metode Terintersepsi | Perilaku Vanilla | Tindakan Mod Saat Tersembunyi | Hasil |
 | :--- | :--- | :--- | :--- |
-| `extractRenderState` | Renders chat background, history text, and command suggestions. | Invokes `super.extractRenderState` and executes `ci.cancel()`. | Chat text and background box are completely invisible. |
-| `keyPressed` | Types characters into `input`, autocompletes commands, cycles history. | Returns `cir.setReturnValue(super.keyPressed(event))`. | Typing and arrow cycling are disabled; `Escape` closes screen normally. |
-| `mouseClicked` | Clicks chat text URLs, suggestions, or chat log selection. | Returns `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Chat selection disabled; GUI buttons (`Leave Bed`, `Show Chat`) work cleanly. |
-| `mouseScrolled` | Scrolls chat log history up and down. | Returns `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Log scrolling disabled; screen remains static. |
+| `extractRenderState` | Merender latar belakang obrolan, teks riwayat, dan saran perintah. | Memanggil `super.extractRenderState` dan mengeksekusi `ci.cancel()`. | Teks obrolan dan kotak latar belakang sepenuhnya tidak terlihat. |
+| `keyPressed` | Mengetik karakter ke `input`, melengkapi perintah otomatis, memutar riwayat. | Mengembalikan `cir.setReturnValue(super.keyPressed(event))`. | Pengetikan dan tombol panah dinonaktifkan; `Escape` menutup layar secara normal. |
+| `mouseClicked` | Mengklik URL obrolan, saran, atau pilihan riwayat obrolan. | Mengembalikan `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Pemilihan obrolan dinonaktifkan; tombol antarmuka (`Tinggalkan Tempat Tidur`, `Tampilkan Obrolan`) berfungsi lancar. |
+| `mouseScrolled` | Menggulir riwayat obrolan ke atas dan ke bawah. | Mengembalikan `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Pengguliran dinonaktifkan; layar tetap statis. |
 
 ---
 
-## 💻 Source Code Verification
+## 💻 Verifikasi Kode Sumber
 
 ```java
 // Sourced from ChatScreenMixin.java
@@ -67,4 +67,4 @@ private void onKeyPressed(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]

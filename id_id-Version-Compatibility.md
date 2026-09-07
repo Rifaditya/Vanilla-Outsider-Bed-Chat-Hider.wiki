@@ -1,29 +1,29 @@
 # 🧭 Kompatibilitas Versi
 
-| Technical Parameter | Specification |
+| Parameter Teknis | Spesifikasi |
 | :--- | :--- |
-| **Minecraft Release Era** | **Modern Sovereign Era (`MC 26.2+`)** |
-| **Target Version Dependency** | `minecraft: >=26.2-` (Open-Ended Forward Compatible) |
+| **Era Rilis Minecraft** | **Era Berdaulat Modern (`MC 26.2+`)** |
+| **Ketergantungan Versi Target** | `minecraft: >=26.2-` (Kompatibel ke Depan Terbuka) |
 | **Fabric Loader Requirement** | `fabricloader: >=0.16.9` |
-| **Java Development Kit** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
-| **Runtime Dependencies** | **Zero Runtime Dependencies** (Fabric API NOT required) |
-| **Build Tooling** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
-| **Active Version Policy** | **1 JAR for 1 Version** (Current active release focus) |
+| **Kit Pengembangan Java** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
+| **Ketergantungan Runtime** | **Nol Ketergantungan Runtime** (Fabric API TIDAK diperlukan) |
+| **Alat Build** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
+| **Kebijakan Versi Aktif** | **1 JAR untuk 1 Versi** (Fokus rilis aktif saat ini) |
 
 ---
 
-## 📌 Sovereign Era Version Policy
+## 📌 Kebijakan Versi Era Berdaulat
 
-Vanilla Outsider: Bed Chat Hider adheres strictly to the **1 JAR for 1 Version** development standard:
-* Active development and bug fixes are focused exclusively on the latest target release drop (`Minecraft 26.2+`).
-* When a major new annual drop is released (e.g. 26.3), the older version branch is cleanly archived without legacy backport cycles.
-* Thanks to open-ended bounds (`>=26.2-`), compatible point releases run seamlessly without requiring artificial mod updates.
+Vanilla Outsider: Bed Chat Hider mematuhi standar pengembangan **1 JAR untuk 1 Versi** secara ketat:
+* Pengembangan aktif dan perbaikan bug difokuskan secara eksklusif pada rilis target terbaru (`Minecraft 26.2+`).
+* Ketika rilis tahunan besar baru diterbitkan (misalnya 26.3), cabang versi yang lebih lama diarsipkan dengan rapi tanpa siklus backport warisan.
+* Berkat batasan terbuka (`>=26.2-`), rilis pembaruan yang kompatibel berjalan mulus tanpa memerlukan pembaruan mod buatan.
 
 ---
 
 ## 🛡️ ModVersionGuard Architecture
 
-To protect world saves and guarantee crash-free startup, Bed Chat Hider includes zero-dependency runtime class verification:
+Untuk melindungi simpanan dunia dan menjamin booting bebas kerusakan, Bed Chat Hider menyertakan verifikasi kelas runtime tanpa ketergantungan:
 
 ```
                   [ Game Launch / Mod Init ]
@@ -50,13 +50,13 @@ To protect world saves and guarantee crash-free startup, Bed Chat Hider includes
 ModVersionGuard.checkClass("Bed Chat Hider", "net.minecraft.client.gui.screens.ChatScreen");
 ```
 
-If an incompatible game runtime is detected, execution halts safely with an explicit ASCII diagnostic banner rather than causing silent chunk corruption or cryptic bytecode crashes.
+Jika runtime game yang tidak kompatibel terdeteksi, eksekusi dihentikan dengan aman dengan banner diagnostik ASCII eksplisit untuk mencegah kerusakan.
 
 ---
 
 ## 📊 Compatibility Matrix
 
-| Minecraft Version | Mod Release | Fabric Loader | Java Target | Fabric API Runtime | Support Status |
+| Versi Minecraft | Rilis Mod | Fabric Loader | Target Java | Runtime Fabric API | Status Dukungan |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **26.2** | `1.0.4+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟢 **Active / Supported** |
 | **26.2** | `1.0.3+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟡 Archived |
@@ -66,4 +66,4 @@ If an incompatible game runtime is detected, execution halts safely with an expl
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]] | [[Pengaturan Pengembang & Kompilasi|id_id-Developer-Setup-and-Building]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]] | [[Pengaturan Pengembang & Kompilasi|id_id-Developer-Setup-and-Building]]

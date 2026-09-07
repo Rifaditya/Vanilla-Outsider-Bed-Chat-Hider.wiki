@@ -1,23 +1,23 @@
 # 🚀 Leistung & Rendering-Optimierung
 
-| Metric | Measured Impact |
+| Metrik | Gemessene Auswirkung |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **Tick-Overhead** | $0.000\text{ ms/Tick}$ (keine Ticking-Listener oder Hintergrundprozesse) |
+| **Frame-Renderzeit** | Netto-Reduzierung (ca. $-0.05\text{ ms/Frame}$ bei ausgeblendetem Chat) |
+| **Speicherbelegung pro Tick** | $0\text{ Bytes/Tick}$ (keine Belegung im Hot-Path) |
+| **Heap-Speichernutzung** | $< 1\text{ KB}$ statischer Speicher |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ Warum das Ausblenden des Chats die Schlafleistung verbessert
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+Im Vanilla-Minecraft zwingt jeder beim Schlafen gerenderte Frame den Client zu:
+1. Textglyphen für den gesamten sichtbaren Chat-Verlaufspuffer zu extrahieren.
+2. Das halbtransparente dunkle Hintergrund-Quadrat für das Eingabefeld zu rastern.
+3. Befehlsvorschläge und Cursor-Animationen zu rendern.
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+Durch das Abfangen von `extractRenderState` und das Abbrechen des `ChatScreen`-Renderings im ausgeblendeten Zustand umgeht Bed Chat Hider diese Zeichenaufrufe vollständig, was zu einem saubereren Frame-Graphen und einer reduzierten GPU-Last führt!
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Chat-Sichtbarkeit & Eingabeblockierung|de_de-Chat-Visibility-and-Input-Blocking]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Chat-Sichtbarkeit & Eingabeblockierung|de_de-Chat-Visibility-and-Input-Blocking]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]

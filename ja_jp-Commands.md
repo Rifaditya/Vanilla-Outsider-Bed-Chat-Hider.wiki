@@ -1,20 +1,20 @@
 # 💬 コマンドと設計方針
 
-| Parameter | Policy & Scope |
+| パラメータ | 適用方針と範囲 |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **コマンドシステム** | Brigadier コマンド登録数：`0` |
+| **ユーザー操作** | ベッド上の直接グラフィックボタン (`ButtonBuilder`) |
+| **必要な OP 権限** | なし (`レベル 0` - 一般クライアントプレイヤー) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 非実装方針と設計スコープ
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider はスラッシュコマンド（`/bedchathider` など）を一切登録しません：
+* コマンド実行にはキーボード入力が必要ですが、睡眠中にチャットが非表示の際は意図的に無効化されます。
+* すべての操作はベッド画面上のグラフィカルボタン（**チャット非表示** / **チャット表示**）を介してシームレスに行われます。
+* コマンド登録ゼロにより、クライアントの補全ツリーがクリーンに保たれ、パケットオーバーヘッドを防止します。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ゲームルール (GameRules)|ja_jp-GameRules]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ゲームルール (GameRules)|ja_jp-GameRules]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]]

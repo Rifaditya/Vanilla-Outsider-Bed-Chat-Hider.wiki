@@ -1,21 +1,21 @@
 # 📜 Spielregeln (GameRules)
 
-| Parameter | Policy & Scope |
+| Parameter | Richtlinie & Geltungsbereich |
 | :--- | :--- |
 | **Mod Category** | **Pure Client-Side Quality-of-Life Mod** |
-| **Registered Custom GameRules** | `0` (Zero server-side rules) |
-| **Server Interaction** | None (Client-local UI modification only) |
-| **Multiplayer Compatibility** | Fully compatible with 100% vanilla and modded servers |
+| **Registrierte GameRules** | `0` (Keine serverseitigen Regeln) |
+| **Server-Interaktion** | Keine (nur client-lokale UI-Modifikation) |
+| **Mehrspieler-Kompatibilität** | Vollständig kompatibel mit 100% Vanilla- und Mod-Servern |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Richtlinie zum Verzicht & Designumfang
 
-Bed Chat Hider intentionally registers **no custom GameRules**:
-* The mod operates purely inside the client's screen renderer (`InBedChatScreen` and `ChatScreen`).
-* Server gameplay rules regarding sleeping (such as `playersSleepingPercentage` or `doDaylightCycle`) remain 100% untouched and function normally.
-* Players can connect to any vanilla or modded dedicated server with Bed Chat Hider installed on their client without needing server-side support or permissions.
+Bed Chat Hider registriert absichtlich **keine benutzerdefinierten GameRules**:
+* Die Mod arbeitet ausschließlich im Bildschirm-Renderer des Clients (`InBedChatScreen` und `ChatScreen`).
+* Serverseitige Spielregeln zum Schlafen (wie `playersSleepingPercentage` oder `doDaylightCycle`) bleiben zu 100% unberührt und funktionieren normal.
+* Spieler können sich mit auf ihrem Client installiertem Bed Chat Hider mit jedem Vanilla- oder modifizierten Dedicated Server verbinden, ohne serverseitige Unterstützung oder Berechtigungen zu benötigen.
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Befehle & Abwesenheitsrichtlinie|de_de-Commands]] | [[Konfiguration & Einstellungen|de_de-Configuration]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Befehle & Abwesenheitsrichtlinie|de_de-Commands]] | [[Konfiguration & Einstellungen|de_de-Configuration]]

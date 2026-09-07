@@ -1,27 +1,27 @@
 # ❓ Solução de Problemas e Perguntas Frequentes
 
-| Topic | Quick Solution |
+| Tópico | Solução rápida |
 | :--- | :--- |
-| **ModVersionGuard Startup Halt** | Verify you are running Minecraft 26.2+ with Java 25. |
-| **Button Overlapping** | Check if other mods heavily alter the `InBedChatScreen` layout. |
-| **Chat Still Typing** | Make sure you clicked 'Hide Chat' so the button displays 'Show Chat'. |
+| **Interrupção de inicialização pelo ModVersionGuard** | Verifique se você está executando o Minecraft 26.2+ com Java 25. |
+| **Sobreposição de botões** | Verifique se outros mods alteram profundamente o layout de `InBedChatScreen`. |
+| **O chat ainda digita** | Certifique-se de ter clicado em 'Ocultar chat' para que o botão exiba 'Mostrar chat'. |
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ)
+## ❓ Perguntas frequentes (FAQ)
 
-### Q1: Does Bed Chat Hider work on multiplayer servers?
-**A**: Yes! Bed Chat Hider is 100% client-side. The server does not need the mod installed, and you will not get kicked or banned for using it.
+### P1: O Bed Chat Hider funciona em servidores multijogador?
+**R**: Sim! O Bed Chat Hider é 100% do lado do cliente. O servidor não precisa ter o mod instalado.
 
-### Q2: Does this mod require Fabric API?
-**A**: No. Bed Chat Hider has **zero runtime dependencies** and runs with pure Fabric Loader.
+### P2: Este mod requer Fabric API?
+**R**: Não. O Bed Chat Hider possui **zero dependências em tempo de execução** e roda com o puro Fabric Loader.
 
-### Q3: Why does my game refuse to launch with an ASCII warning banner?
-**A**: The built-in `ModVersionGuard` protects your worlds. If you attempt to run the mod on an unsupported Minecraft version where `ChatScreen` is missing or relocated, the guard halts startup safely to prevent save corruption. Update to Minecraft 26.2+.
+### P3: Por que meu jogo se recusa a iniciar com um banner de aviso ASCII?
+**R**: O `ModVersionGuard` integrado protege seus mundos. Se você tentar rodar em uma versão não suportada, ele interrompe a inicialização com segurança para evitar corrupção de salvamentos. Atualize para Minecraft 26.2+.
 
-### Q4: Can I use this with shaders and sleep mods?
-**A**: Yes! Bed Chat Hider is fully compatible with Iris/Sodium shaders and works especially well with **Vanilla Outsider: True Sleep**.
+### P4: Posso usar isso com shaders e outros mods de sono?
+**R**: Sim! O Bed Chat Hider é totalmente compatível com shaders Iris/Sodium e funciona especialmente bem com **Vanilla Outsider: True Sleep**.
 
 ---
 
-*Related Pages*: [[Início|pt_br-Home]] | [[Compatibilidade de Versões|pt_br-Version-Compatibility]] | [[Sinergia com True Sleep|pt_br-True-Sleep-Synergy]]
+*Páginas relacionadas*: [[Início|pt_br-Home]] | [[Compatibilidade de Versões|pt_br-Version-Compatibility]] | [[Sinergia com True Sleep|pt_br-True-Sleep-Synergy]]

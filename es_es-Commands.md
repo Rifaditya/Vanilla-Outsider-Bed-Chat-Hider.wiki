@@ -1,20 +1,20 @@
 # 💬 Comandos y Política de Ausencia
 
-| Parameter | Policy & Scope |
+| Parámetro | Política y alcance |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **Sistema de comandos** | `0` comandos Brigadier registrados |
+| **Interacción del usuario** | Botón gráfico directo en la cama (`ButtonBuilder`) |
+| **Permisos de operador requeridos** | Ninguno (`Nivel 0` - jugador estándar del cliente) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Política de ausencia y alcance de diseño
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider NO registra ningún comando de barra diagonal (`/bedchathider` o similar):
+* Los comandos requieren escribir en el teclado, lo cual se deshabilita intencionalmente al dormir con el chat oculto.
+* Toda la interacción se maneja de forma fluida mediante los botones gráficos en la cama (**Ocultar chat** / **Mostrar chat**).
+* Cero registros de comandos mantiene limpio el árbol de autocompletado del cliente y evita la sobrecarga de paquetes.
 
 ---
 
-*Related Pages*: [[Inicio|es_es-Home]] | [[Reglas de Juego (GameRules)|es_es-GameRules]] | [[Interfaz y Disposición de Cama|es_es-Bed-Screen-UI-and-Layout]]
+*Páginas relacionadas*: [[Inicio|es_es-Home]] | [[Reglas de Juego (GameRules)|es_es-GameRules]] | [[Interfaz y Disposición de Cama|es_es-Bed-Screen-UI-and-Layout]]

@@ -1,39 +1,39 @@
 # 🌌 Synergie avec True Sleep
 
-| Parameter | Technical Details |
+| Paramètre | Détails techniques |
 | :--- | :--- |
-| **Companion Mod** | **Vanilla Outsider: True Sleep** |
-| **Mod Synergy Type** | Celestial Visual De-cluttering & Time-Lapse Panorama |
-| **Platform Link** | [True Sleep on Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
-| **Sidedness** | Client-Only (Bed Chat Hider) + Server/Client (True Sleep) |
+| **Mod compagnon** | **Vanilla Outsider: True Sleep** |
+| **Type de synergie du mod** | Désencombrement visuel céleste et panorama time-lapse |
+| **Lien de la plateforme** | [True Sleep sur Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
+| **Côté d'exécution** | Client uniquement (Bed Chat Hider) + Serveur/Client (True Sleep) |
 
 ---
 
-## 🌟 The Vision of Vanilla Outsider Sleeping
+## 🌟 La vision du sommeil selon Vanilla Outsider
 
-In Vanilla Minecraft, sleeping instantly fast-forwards the world while dimming the screen with a heavy black vignette and cluttering the view with the chat log and command input box.
+Dans Minecraft vanilla, le sommeil avance instantanément le monde tout en assombrissant l'écran avec une lourde vignette noire et en encombrant la vue avec le journal de chat et la boîte de commandes.
 
-When combining **Bed Chat Hider** with **True Sleep**:
-1. **True Sleep** accelerates time smoothly, simulating real astronomical celestial movement (sun setting, stars rotating, moon tracking across the sky, rain clouds rolling past).
-2. **Bed Chat Hider** clears the chat overlay, providing an uninterrupted cinematic window into the nighttime world!
+En combinant **Bed Chat Hider** avec **True Sleep** :
+1. **True Sleep** accélère le temps en douceur, simulant le mouvement céleste réel (coucher de soleil, rotation des étoiles, lune traversant le ciel, nuages de pluie défilant).
+2. **Bed Chat Hider** efface l'interface du chat, offrant une fenêtre cinématique ininterrompue sur le monde nocturne !
 
 ---
 
-## 🖼️ Comparative Sleep Experience
+## 🖼️ Expérience de sommeil comparative
 
-| Configuration | Sleep Visual Appearance | Chat Visibility | Aesthetic Quality |
+| Configuration | Apparence visuelle du sommeil | Visibilité du chat | Qualité esthétique |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Minecraft** | Black vignette fade, static freeze | Chat box visible | Standard Functional |
-| **Bed Chat Hider (Alone)** | Black vignette fade, static freeze | **Chat box hidden** | Clean Functional |
-| **Bed Chat Hider + True Sleep** | **Crystal clear sky, live time-lapse** | **Chat box hidden** | 🌟 **Cinematic Masterpiece** |
+| **Minecraft vanilla** | Fondu en vignette noire, gel statique | Boîte de chat visible | Fonctionnel standard |
+| **Bed Chat Hider seul** | Fondu en vignette noire, gel statique | **Chat masqué** | Propre et fonctionnel |
+| **Bed Chat Hider + True Sleep** | **Ciel cristallin, time-lapse en direct** | **Chat masqué** | 🌟 **Chef-d'œuvre cinématique** |
 
 ---
 
 ## 📸 Media Comparison
 
-* **With True Sleep & Chat Hidden**: Complete clarity of the nighttime sky and landscape.
-* **Without True Sleep & Chat Hidden**: Clean vanilla dark sleep background with zero chat obstruction.
+* **Avec True Sleep et chat masqué** : Clarté totale du ciel nocturne et du paysage.
+* **Sans True Sleep et chat masqué** : Fond de sommeil sombre vanilla épuré sans aucune gêne du chat.
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Performances et Rendu|fr_fr-Performance-and-Rendering]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Performances et Rendu|fr_fr-Performance-and-Rendering]]

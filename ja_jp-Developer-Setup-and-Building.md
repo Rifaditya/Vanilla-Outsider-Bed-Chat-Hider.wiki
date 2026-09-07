@@ -1,9 +1,9 @@
 # 🛠️ 開発環境のセットアップとビルド
 
-| Parameter | Technical Details |
+| パラメータ | 技術的仕様 |
 | :--- | :--- |
-| **Target Java Version** | `Java 25` (Hotspot JDK 25) |
-| **Build Automation** | Gradle 9.3+ with Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
+| **ターゲット Java バージョン** | `Java 25` (Hotspot JDK 25) |
+| **ビルド自動化** | Gradle 9.3+ および Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
 | **Minecraft Target** | `26.2` |
 | **Fabric Loader** | `0.19.3` |
 | **Fabric API (Build)** | `0.152.2+26.2` |
@@ -14,32 +14,32 @@
 ## 🚀 Step-by-Step Environment Setup
 
 ### 1. Prerequisites
-* Install **JDK 25** (e.g. Eclipse Adoptium Temurin 25).
+* **JDK 25** (例: Eclipse Adoptium Temurin 25) をインストールしてください。
 * Configure `gradle.properties`:
   ```properties
   org.gradle.java.home=C:/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot
   ```
 
-### 2. Cloning the Repository
+### 2. リポジトリのクローン
 ```bash
 git clone https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider.git
 cd Vanilla-Outsider-Bed-Chat-Hider
 ```
 
-### 3. Compiling the Release JAR
+### 3. リリース JAR のコンパイル
 ```bash
 ./gradlew build --no-daemon
 ```
-The compiled output JAR will be generated at `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
+コンパイルされた出力 JAR は `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar` に生成されます。
 
-### 4. Running the Development Client
+### 4. 開発テストクライアントの実行
 ```bash
 ./gradlew runClient --no-daemon
 ```
 
 ---
 
-## 📁 Source Code Directory Structure
+## 📁 ソースコードのディレクトリ構造
 
 ```
 Vanilla-Outsider-Bed-Chat-Hider/
@@ -66,4 +66,4 @@ Vanilla-Outsider-Bed-Chat-Hider/
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]] | [[バージョン互換性|ja_jp-Version-Compatibility]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]] | [[バージョン互換性|ja_jp-Version-Compatibility]]

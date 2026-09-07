@@ -1,19 +1,19 @@
 # 🏆 進捗システム
 
-| Parameter | Policy & Scope |
+| パラメータ | 適用方針と範囲 |
 | :--- | :--- |
-| **Custom Advancements** | `0` JSON Criteria Registered |
-| **Vanilla Milestone Integration** | Fully preserves `minecraft:adventure/sleep_in_bed` |
-| **Progression Impact** | Zero disruption to vanilla or modpack advancement trees |
+| **カスタム進捗** | 登録 JSON 基準数：`0` |
+| **バニラ実績との統合** | `minecraft:adventure/sleep_in_bed` を完全保持 |
+| **ゲーム進行への影響** | バニラや Mod パックの進捗ツリーへの干渉ゼロ |
 
 ---
 
-## 📌 Absence Policy & Vanilla Progression
+## 📌 非実装方針とバニラ進行の調和
 
-Bed Chat Hider does NOT inject custom advancement JSONs:
-* The mod modifies only screen widget presentation and does not intercept player sleep statistics or criteria triggers.
-* Earning the vanilla **"Sweet Dreams"** advancement (`minecraft:adventure/sleep_in_bed`) triggers normally the first time you sleep in a bed.
+Bed Chat Hider はカスタム進捗 JSON を挿入しません：
+* 本 Mod は画面ウィジェットの表示のみを変更し、プレイヤーの睡眠統計や進捗条件トリガーを遮断することはありません。
+* 初めてベッドで寝た際のバニラ進捗 **「甘い夢」** (`minecraft:adventure/sleep_in_bed`) は通常通り解除されます。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ゲームルール (GameRules)|ja_jp-GameRules]] | [[設定とゼロ構成設計|ja_jp-Configuration]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ゲームルール (GameRules)|ja_jp-GameRules]] | [[設定とゼロ構成設計|ja_jp-Configuration]]

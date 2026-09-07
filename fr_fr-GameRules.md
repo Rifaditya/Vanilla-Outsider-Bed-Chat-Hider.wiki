@@ -1,21 +1,21 @@
 # 📜 Règles du Jeu (GameRules)
 
-| Parameter | Policy & Scope |
+| Paramètre | Politique et portée |
 | :--- | :--- |
 | **Mod Category** | **Pure Client-Side Quality-of-Life Mod** |
-| **Registered Custom GameRules** | `0` (Zero server-side rules) |
-| **Server Interaction** | None (Client-local UI modification only) |
-| **Multiplayer Compatibility** | Fully compatible with 100% vanilla and modded servers |
+| **GameRules personnalisées enregistrées** | `0` (zéro règle côté serveur) |
+| **Interaction avec le serveur** | Aucune (modification locale de l'interface uniquement) |
+| **Compatibilité multijoueur** | Entièrement compatible avec les serveurs 100% vanilla et moddés |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Politique d'absence et portée de conception
 
-Bed Chat Hider intentionally registers **no custom GameRules**:
-* The mod operates purely inside the client's screen renderer (`InBedChatScreen` and `ChatScreen`).
-* Server gameplay rules regarding sleeping (such as `playersSleepingPercentage` or `doDaylightCycle`) remain 100% untouched and function normally.
-* Players can connect to any vanilla or modded dedicated server with Bed Chat Hider installed on their client without needing server-side support or permissions.
+Bed Chat Hider n'enregistre intentionnellement **aucune GameRule personnalisée** :
+* Le mod fonctionne uniquement dans le moteur de rendu d'écran du client (`InBedChatScreen` et `ChatScreen`).
+* Les règles de jeu du serveur concernant le sommeil (comme `playersSleepingPercentage` ou `doDaylightCycle`) restent 100% intactes et fonctionnent normalement.
+* Les joueurs peuvent se connecter à n'importe quel serveur dédié vanilla ou moddé avec Bed Chat Hider installé sur leur client sans nécessiter d'assistance ni de permissions côté serveur.
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Commandes et Politique d'Absence|fr_fr-Commands]] | [[Configuration et Paramètres|fr_fr-Configuration]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Commandes et Politique d'Absence|fr_fr-Commands]] | [[Configuration et Paramètres|fr_fr-Configuration]]

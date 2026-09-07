@@ -1,21 +1,21 @@
 # ⚙️ 設定とゼロ構成設計
 
-| Parameter | Specification |
+| パラメータ | 仕様要件 |
 | :--- | :--- |
-| **Configuration Files** | `0` Disk Files (`config/` folder untouched) |
-| **Configuration GUI** | None needed (Plug-and-play in-bed toggle) |
-| **State Persistence Model** | In-Memory Session Storage (`BedChatHiderClient.hideChat`) |
-| **ModMenu Integration** | Displayed in mod list with metadata (no config screen needed) |
+| **設定ファイル** | ディスクファイル `0` 件 (`config/` フォルダは無変更) |
+| **設定 GUI** | 不要 (ベッド画面上のトグルボタンで即時動作) |
+| **状態保持モデル** | インメモリセッションストレージ (`BedChatHiderClient.hideChat`) |
+| **ModMenu 統合** | メタデータ付きで Mod 一覧に表示 (設定画面は不要) |
 
 ---
 
 ## 📌 Zero-Configuration Architecture
 
-Bed Chat Hider is built on a **zero-configuration** philosophy:
-* No complex TOML, JSON, or YAML configuration files to maintain.
-* No need to edit files before playing; simply launch the game, enter a bed, and click the button.
-* Your toggle choice remains active throughout your entire game session.
+Bed Chat Hider は**ゼロ構成（設定不要）**の哲学に基づいて構築されています：
+* 複雑な TOML、JSON、YAML 設定ファイルを管理する必要はありません。
+* プレイ前にファイルを編集する必要はありません。ゲームを起動し、ベッドに入ってボタンをクリックするだけです。
+* 選択した切り替え状態は、ゲームセッション中ずっと維持されます。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[セッション状態の保持|ja_jp-Session-State-Persistence]] | [[ゼロ依存アーキテクチャ|ja_jp-Zero-Dependency-Design]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[セッション状態の保持|ja_jp-Session-State-Persistence]] | [[ゼロ依存アーキテクチャ|ja_jp-Zero-Dependency-Design]]

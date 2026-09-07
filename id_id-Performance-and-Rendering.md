@@ -1,23 +1,23 @@
 # 🚀 Performa & Optimasi Render
 
-| Metric | Measured Impact |
+| Metrik Performa | Dampak Terukur |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **Beban Tick** | $0.000\text{ ms/tick}$ (Tanpa pendengar tick atau pekerja latar belakang) |
+| **Waktu Render Bingkai** | Pengurangan bersih (sekitar $-0.05\text{ ms/frame}$ saat obrolan disembunyikan) |
+| **Alokasi Memori Per Tick** | $0\text{ byte/tick}$ (Nol alokasi pada jalur panas) |
+| **Penggunaan Memori Heap** | $< 1\text{ KB}$ memori statis |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ Mengapa Menyembunyikan Obrolan Meningkatkan Kinerja Tidur
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+Di Minecraft Vanilla, setiap frame yang dirender saat tidur memaksa klien untuk:
+1. Mengekstrak glif teks untuk seluruh buffer riwayat obrolan yang terlihat.
+2. Merasterisasi latar belakang gelap semi-transparan untuk kotak input.
+3. Merender saran perintah dan animasi kursor.
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+Dengan mengintersepsi `extractRenderState` dan membatalkan rendering `ChatScreen` saat tersembunyi, Bed Chat Hider melewati panggilan gambar ini sepenuhnya, menghasilkan grafik frame yang lebih bersih dan beban GPU yang berkurang!
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]

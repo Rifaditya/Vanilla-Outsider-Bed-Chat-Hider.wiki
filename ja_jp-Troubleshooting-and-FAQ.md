@@ -1,27 +1,27 @@
 # ❓ トラブルシューティングとFAQ
 
-| Topic | Quick Solution |
+| トピック | 解決策 |
 | :--- | :--- |
-| **ModVersionGuard Startup Halt** | Verify you are running Minecraft 26.2+ with Java 25. |
-| **Button Overlapping** | Check if other mods heavily alter the `InBedChatScreen` layout. |
-| **Chat Still Typing** | Make sure you clicked 'Hide Chat' so the button displays 'Show Chat'. |
+| **ModVersionGuard 起動停止** | Java 25 環境の Minecraft 26.2+ で実行しているか確認してください。 |
+| **ボタンの重複** | 他の Mod が `InBedChatScreen` のレイアウトを大幅に変更していないか確認してください。 |
+| **チャット入力が続く場合** | 「チャット非表示」をクリックして、ボタンが「チャット表示」になっていることを確認してください。 |
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ)
+## ❓ よくある質問 (FAQ)
 
-### Q1: Does Bed Chat Hider work on multiplayer servers?
-**A**: Yes! Bed Chat Hider is 100% client-side. The server does not need the mod installed, and you will not get kicked or banned for using it.
+### Q1: Bed Chat Hider はマルチプレイサーバーでも動作しますか？
+**回答**：はい！Bed Chat Hider は 100% クライアント専用です。サーバー側に導入する必要はありません。
 
-### Q2: Does this mod require Fabric API?
-**A**: No. Bed Chat Hider has **zero runtime dependencies** and runs with pure Fabric Loader.
+### Q2: この Mod には Fabric API が必要ですか？
+**回答**：いいえ。Bed Chat Hider は**実行時依存関係ゼロ**であり、素の Fabric Loader だけで動作します。
 
-### Q3: Why does my game refuse to launch with an ASCII warning banner?
-**A**: The built-in `ModVersionGuard` protects your worlds. If you attempt to run the mod on an unsupported Minecraft version where `ChatScreen` is missing or relocated, the guard halts startup safely to prevent save corruption. Update to Minecraft 26.2+.
+### Q3: ASCII 警告バナーが表示されてゲームが起動しないのはなぜですか？
+**回答**：内蔵の `ModVersionGuard` がワールドセーブを保護します。非対応バージョンで実行しようとすると、セーブ破損を防ぐため安全に起動を停止します。Minecraft 26.2+ に更新してください。
 
-### Q4: Can I use this with shaders and sleep mods?
-**A**: Yes! Bed Chat Hider is fully compatible with Iris/Sodium shaders and works especially well with **Vanilla Outsider: True Sleep**.
+### Q4: シェーダーや他の睡眠 Mod と併用できますか？
+**回答**：はい！Bed Chat Hider は Iris/Sodium シェーダーと完全互換であり、特に **Vanilla Outsider: True Sleep** との併用が強く推奨されます。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[バージョン互換性|ja_jp-Version-Compatibility]] | [[True Sleepとの相乗効果|ja_jp-True-Sleep-Synergy]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[バージョン互換性|ja_jp-Version-Compatibility]] | [[True Sleepとの相乗効果|ja_jp-True-Sleep-Synergy]]

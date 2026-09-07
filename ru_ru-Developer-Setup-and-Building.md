@@ -1,9 +1,9 @@
 # 🛠️ Настройка среды разработки и сборка
 
-| Parameter | Technical Details |
+| Параметр | Технические детали |
 | :--- | :--- |
-| **Target Java Version** | `Java 25` (Hotspot JDK 25) |
-| **Build Automation** | Gradle 9.3+ with Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
+| **Целевая версия Java** | `Java 25` (Hotspot JDK 25) |
+| **Автоматизация сборки** | Gradle 9.3+ с Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
 | **Minecraft Target** | `26.2` |
 | **Fabric Loader** | `0.19.3` |
 | **Fabric API (Build)** | `0.152.2+26.2` |
@@ -14,32 +14,32 @@
 ## 🚀 Step-by-Step Environment Setup
 
 ### 1. Prerequisites
-* Install **JDK 25** (e.g. Eclipse Adoptium Temurin 25).
+* Установите **JDK 25** (например, Eclipse Adoptium Temurin 25).
 * Configure `gradle.properties`:
   ```properties
   org.gradle.java.home=C:/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot
   ```
 
-### 2. Cloning the Repository
+### 2. Клонирование репозитория
 ```bash
 git clone https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider.git
 cd Vanilla-Outsider-Bed-Chat-Hider
 ```
 
-### 3. Compiling the Release JAR
+### 3. Компиляция релизного JAR
 ```bash
 ./gradlew build --no-daemon
 ```
-The compiled output JAR will be generated at `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
+Скомпилированный выходной JAR-файл будет сгенерирован по пути `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
 
-### 4. Running the Development Client
+### 4. Запуск тестового клиента разработки
 ```bash
 ./gradlew runClient --no-daemon
 ```
 
 ---
 
-## 📁 Source Code Directory Structure
+## 📁 Структура каталогов исходного кода
 
 ```
 Vanilla-Outsider-Bed-Chat-Hider/
@@ -66,4 +66,4 @@ Vanilla-Outsider-Bed-Chat-Hider/
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]] | [[Совместимость версий|ru_ru-Version-Compatibility]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]] | [[Совместимость версий|ru_ru-Version-Compatibility]]

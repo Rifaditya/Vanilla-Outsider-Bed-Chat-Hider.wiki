@@ -1,21 +1,21 @@
 # ⚡ Desain Tanpa Dependensi
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
 | **Runtime Dependencies** | **Zero Runtime Dependencies** (`fabricloader: >=0.16.9`, `minecraft: >=26.2-`, `java: >=25`) |
-| **Fabric API at Runtime** | **Not Required** (Removed in v1.0.2) |
-| **JAR File Size** | Minimal footprint (~528 KB) |
-| **Modpack Mod Count** | Standalone plug-and-play |
+| **Fabric API saat Runtime** | **Tidak Diperlukan** (Dihapus di v1.0.2) |
+| **Ukuran File JAR** | Jejak minimal (~528 KB) |
+| **Jumlah Mod Modpack** | Plug-and-play mandiri |
 
 ---
 
-## 🎯 The Philosophy of Zero Runtime Dependencies
+## 🎯 Filosofi Nol Ketergantungan Runtime
 
-Many quality-of-life mods unnecessarily depend on heavy runtime library bundles. Bed Chat Hider achieves complete functionality using only vanilla Minecraft GUI classes and standard Fabric Loader entrypoints:
-1. **Zero Version Conflicts**: No crashes caused by mismatched Fabric API sub-module versions.
-2. **Instant Loading**: Zero dependency graph resolution delay during client initialization.
-3. **Universal Modpack Fit**: Can be dropped into any client instance regardless of installed mod framework versions.
+Banyak mod peningkatan kualitas hidup yang bergantung pada bundel pustaka runtime berat yang tidak perlu. Bed Chat Hider mencapai fungsionalitas penuh hanya menggunakan kelas GUI Minecraft vanilla dan titik masuk standar Fabric Loader:
+1. **Nol Konflik Versi**: Tidak ada kerusakan yang disebabkan oleh ketidakcocokan versi sub-modul Fabric API.
+2. **Pemuatan Instan**: Nol keterlambatan resolusi grafik ketergantungan selama inisialisasi klien.
+3. **Kesesuaian Modpack Universal**: Dapat dimasukkan ke dalam instans klien mana pun terlepas dari versi kerangka kerja mod yang terpasang.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Kompatibilitas Versi|id_id-Version-Compatibility]] | [[Pengaturan Pengembang & Kompilasi|id_id-Developer-Setup-and-Building]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Kompatibilitas Versi|id_id-Version-Compatibility]] | [[Pengaturan Pengembang & Kompilasi|id_id-Developer-Setup-and-Building]]

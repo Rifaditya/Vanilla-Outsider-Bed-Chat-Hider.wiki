@@ -1,29 +1,29 @@
 # 🧭 版本兼容性与生命周期
 
-| Technical Parameter | Specification |
+| 技术参数 | 规范要求 |
 | :--- | :--- |
-| **Minecraft Release Era** | **Modern Sovereign Era (`MC 26.2+`)** |
-| **Target Version Dependency** | `minecraft: >=26.2-` (Open-Ended Forward Compatible) |
+| **Minecraft 时代** | **现代主权时代 (`MC 26.2+`)** |
+| **目标版本依赖** | `minecraft: >=26.2-` (开放向前兼容) |
 | **Fabric Loader Requirement** | `fabricloader: >=0.16.9` |
-| **Java Development Kit** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
-| **Runtime Dependencies** | **Zero Runtime Dependencies** (Fabric API NOT required) |
-| **Build Tooling** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
-| **Active Version Policy** | **1 JAR for 1 Version** (Current active release focus) |
+| **Java 开发套件** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
+| **运行期依赖** | **零运行期依赖** (无需 Fabric API) |
+| **构建工具链** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
+| **活跃版本策略** | **1 JAR 1 Version 铁律** (聚焦当前活跃版本) |
 
 ---
 
-## 📌 Sovereign Era Version Policy
+## 📌 主权时代版本策略
 
-Vanilla Outsider: Bed Chat Hider adheres strictly to the **1 JAR for 1 Version** development standard:
-* Active development and bug fixes are focused exclusively on the latest target release drop (`Minecraft 26.2+`).
-* When a major new annual drop is released (e.g. 26.3), the older version branch is cleanly archived without legacy backport cycles.
-* Thanks to open-ended bounds (`>=26.2-`), compatible point releases run seamlessly without requiring artificial mod updates.
+Vanilla Outsider: Bed Chat Hider 严格遵循 **1 JAR 1 Version** 开发规范：
+* 活跃开发与缺陷修复专门聚焦于最新目标发布版本 (`Minecraft 26.2+`)。
+* 当推出年度大版本更新（如 26.3）时，旧版本分支将直接封存归档，不进行向后移植循环。
+* 得益于开放式版本界限 (`>=26.2-`)，兼容的小版本更新可无缝运行，无需人为催促模组更新。
 
 ---
 
 ## 🛡️ ModVersionGuard Architecture
 
-To protect world saves and guarantee crash-free startup, Bed Chat Hider includes zero-dependency runtime class verification:
+为保护世界存档并确保启动零崩溃，Bed Chat Hider 内置了零依赖的运行期类加载校验机制：
 
 ```
                   [ Game Launch / Mod Init ]
@@ -50,13 +50,13 @@ To protect world saves and guarantee crash-free startup, Bed Chat Hider includes
 ModVersionGuard.checkClass("Bed Chat Hider", "net.minecraft.client.gui.screens.ChatScreen");
 ```
 
-If an incompatible game runtime is detected, execution halts safely with an explicit ASCII diagnostic banner rather than causing silent chunk corruption or cryptic bytecode crashes.
+若检测到不兼容的游戏运行环境，模组会打印清晰的 ASCII 诊断横幅并安全终止，防止静默区块损坏或难以排查的字节码崩溃。
 
 ---
 
 ## 📊 Compatibility Matrix
 
-| Minecraft Version | Mod Release | Fabric Loader | Java Target | Fabric API Runtime | Support Status |
+| Minecraft 版本 | 模组构建版本 | Fabric Loader | Java 目标 | 运行期 Fabric API | 支持状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **26.2** | `1.0.4+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟢 **Active / Supported** |
 | **26.2** | `1.0.3+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟡 Archived |
@@ -66,4 +66,4 @@ If an incompatible game runtime is detected, execution halts safely with an expl
 
 ---
 
-*Related Pages*: [[首页面板|zh_cn-Home]] | [[零依赖架构设计|zh_cn-Zero-Dependency-Design]] | [[开发者环境与编译构建|zh_cn-Developer-Setup-and-Building]]
+*相关页面*: [[首页面板|zh_cn-Home]] | [[零依赖架构设计|zh_cn-Zero-Dependency-Design]] | [[开发者环境与编译构建|zh_cn-Developer-Setup-and-Building]]

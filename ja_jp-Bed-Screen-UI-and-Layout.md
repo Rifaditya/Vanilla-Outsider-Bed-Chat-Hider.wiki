@@ -1,12 +1,12 @@
 # 🎛️ ベッド画面UIとレイアウト
 
-| Parameter | Technical Details |
+| パラメータ | 技術的仕様 |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.InBedChatScreen` |
 | **Superclass** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`InBedChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/InBedChatScreenMixin.java) |
-| **Injection Point** | `@Inject(method = "init", at = @At("TAIL"))` |
-| **Button Width** | $98\text{ px}$ (Left: Leave Bed, Right: Toggle Chat) |
+| **注入ポイント** | `@Inject(method = "init", at = @At("TAIL"))` |
+| **ボタンの幅** | $98\text{ px}$ (左：ベッドから出る、右：チャット切り替え) |
 | **Button Height** | $20\text{ px}$ |
 | **Button Gap** | $4\text{ px}$ |
 | **Vertical Anchor** | $Y = H - 40\text{ px}$ |
@@ -14,22 +14,22 @@
 
 ---
 
-## 🎮 Player Interaction Workflow
+## 🎮 プレイヤーインタラクションの流れ
 
-When a player enters a bed:
-1. Minecraft opens `InBedChatScreen`.
-2. By default in vanilla, a single wide **Leave Bed** button ($200\text{px}$ wide) sits at screen bottom.
-3. Bed Chat Hider dynamically resizes the **Leave Bed** button to $98\text{px}$ and adds a matching $98\text{px}$ **Hide Chat** / **Show Chat** button next to it.
-4. Clicking the toggle button flips the in-memory state, immediately refreshing all widgets without closing the screen or waking the player up.
+プレイヤーがベッドに入ると：
+1. Minecraft が `InBedChatScreen` 画面を開きます。
+2. バニラのデフォルトでは、画面下部に1つの幅広な「**ベッドから出る**」ボタン（幅 $200\text{px}$）が配置されます。
+3. Bed Chat Hider は「**ベッドから出る**」ボタンを動的に $98\text{px}$ に縮小し、その隣に揃いの $98\text{px}$ の「**チャット非表示**」/「**チャット表示**」ボタンを追加します。
+4. 切り替えボタンをクリックするとメモリ内の状態が反転し、画面を閉じたりプレイヤーを起こしたりすることなく、すべてのウィジェットが即座に再描画されます。
 
 ---
 
-## 📐 Coordinate Geometry & Split Math
+## 📐 座標ジオメトリと分割計算式
 
-Vanilla Minecraft calculates the single button position as:
+バニラ Minecraft での単一ボタンの配置計算式は以下の通りです：
 $$X_{\text{vanilla}} = \frac{W}{2} - 100, \quad \text{Width} = 200, \quad Y = H - 40$$
 
-Bed Chat Hider decomposes this $200\text{px}$ span into a symmetrical dual-button cluster with a $4\text{px}$ center divide:
+Bed Chat Hider はこの $200\text{px}$ の幅を、中央に $4\text{px}$ の隙間を設けた対称的なデュアルボタンクラスターに分割します：
 
 $$\text{Leave Bed Button: } X_1 = \frac{W}{2} - 100, \quad \text{Width}_1 = 98, \quad Y_1 = H - 40$$
 $$\text{Center Gap: } \Delta X = 4\text{ px}$$
@@ -39,9 +39,9 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 🖼️ Visual ASCII Screen Layout
+## 🖼️ 画面レイアウトの ASCII 図解
 
-### Vanilla Sleep Screen:
+### バニラの睡眠画面：
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -53,7 +53,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Visible):
+### Bed Chat Hider 睡眠画面 (チャット表示)：
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -65,7 +65,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Hidden):
+### Bed Chat Hider 睡眠画面 (チャット非表示)：
 ```
 +-------------------------------------------------------------+
 |                                                             |
@@ -78,7 +78,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 💻 Technical Code Implementation
+## 💻 技術的なコード実装
 
 ```java
 // Sourced from InBedChatScreenMixin.java
@@ -104,4 +104,4 @@ private void onInit(CallbackInfo ci) {
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[チャット表示と入力ブロック|ja_jp-Chat-Visibility-and-Input-Blocking]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[チャット表示と入力ブロック|ja_jp-Chat-Visibility-and-Input-Blocking]] | [[アーキテクチャとMixin詳細|ja_jp-Architecture-and-Mixins]]

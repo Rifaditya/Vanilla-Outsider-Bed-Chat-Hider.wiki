@@ -1,20 +1,20 @@
 # 💬 Commandes et Politique d'Absence
 
-| Parameter | Policy & Scope |
+| Paramètre | Politique et portée |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **Système de commandes** | `0` commande Brigadier enregistrée |
+| **Interaction utilisateur** | Bouton graphique direct dans le lit (`ButtonBuilder`) |
+| **Permissions d'opérateur requises** | Aucune (`Niveau 0` - joueur client standard) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Politique d'absence et portée de conception
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider N'ENREGISTRE AUCUNE commande barre oblique (`/bedchathider` ou similaire) :
+* Les commandes nécessitent une saisie au clavier, intentionnellement désactivée pendant le sommeil lorsque le chat est masqué.
+* Toute l'interaction est gérée via les boutons graphiques du lit (**Masquer le chat** / **Afficher le chat**).
+* Zéro enregistrement de commande garde l'arbre d'autocomplétion du client propre et évite la surcharge de paquets réseau.
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Règles du Jeu (GameRules)|fr_fr-GameRules]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Règles du Jeu (GameRules)|fr_fr-GameRules]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]]

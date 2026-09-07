@@ -1,12 +1,12 @@
 # 🧠 Persistensi Status Sesi
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
-| **Storage Mechanism** | Static In-Memory Field (`BedChatHiderClient.hideChat`) |
+| **Mekanisme Penyimpanan** | Bidang Memori Statis (`BedChatHiderClient.hideChat`) |
 | **Data Type** | `boolean` (Default: `false`) |
-| **Disk Footprint** | $0\text{ bytes}$ (No JSON / NBT files generated) |
-| **Session Lifetime** | Persists across all bed entries during current game launch |
-| **Reset Trigger** | Full game client restart |
+| **Jejak Disk** | $0\text{ byte}$ (Tidak ada file JSON / NBT yang dibuat) |
+| **Masa Hidup Sesi** | Bertahan di semua waktu tidur selama sesi permainan saat ini |
+| **Pemicu Reset** | Mulai ulang klien game sepenuhnya |
 
 ---
 
@@ -29,10 +29,10 @@
 
 ## 💡 Why Zero-Disk Persistence?
 
-1. **Zero Disk I/O Overhead**: Eliminates unnecessary file reads/writes on every sleep cycle.
-2. **Zero Corruption Risk**: No config file to become corrupted, desynchronized, or locked by filesystem errors.
-3. **Session Agility**: Players can adjust their preference dynamically per gaming session without hunting through config folders.
+1. **Nol Beban I/O Disk**: Menghilangkan pembacaan dan penulisan file yang tidak perlu pada setiap siklus tidur.
+2. **Nol Risiko Kerusakan**: Tidak ada file konfigurasi yang dapat rusak, tidak sinkron, atau terkunci oleh kesalahan sistem file.
+3. **Kelincahan Sesi**: Pemain dapat menyesuaikan preferensi secara dinamis per sesi permainan tanpa perlu membuka folder konfigurasi.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Konfigurasi & Pengaturan|id_id-Configuration]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Konfigurasi & Pengaturan|id_id-Configuration]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]]

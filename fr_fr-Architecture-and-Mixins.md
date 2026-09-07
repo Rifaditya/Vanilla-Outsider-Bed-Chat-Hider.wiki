@@ -1,6 +1,6 @@
 # 🧩 Architecture et Analyse des Mixins
 
-| Parameter | Technical Details |
+| Paramètre | Détails techniques |
 | :--- | :--- |
 | **Root Package** | `net.vanillaoutsider.bedchathider` |
 | **Mixin Configuration** | `vanilla-outsider-bed-chat-hider.mixins.json` |
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Class Architecture Overview
+## 🏛️ Vue d'ensemble de l'architecture des classes
 
 ```
                         [ BedChatHiderClient ]
@@ -21,36 +21,36 @@
        (Widget & Layout Injection)        (Input & Render Gating)
                   │                               │
                   ▼                               ▼
-     Reposition 'Leave Bed' &             Bypass chat rendering,
-     Inject 'Hide Chat' Button            keys, clicks, and scroll
+     Repositionne 'Quitter le lit' et bouton 'Masquer le chat' Contourne le rendu du chat, touches, clics et molette
+     
 ```
 
 ---
 
-## 🔍 Detailed Mixin Injection Inventory
+## 🔍 Inventaire détaillé des injections Mixin
 
 ### 1. `InBedChatScreenMixin` (`InBedChatScreen.class`)
-* **Target Method**: `init()`
-* **Injection Point**: `@At("TAIL")`
+* **Méthode cible**: `init()`
+* **Point d'injection**: `@At("TAIL")`
 * **Actions**:
-  - Resizes `leaveBedButton` from $200\text{px}$ to $98\text{px}$ at $X = W/2 - 100$.
-  - Adds toggle `Button` of $98\text{px}$ at $X = W/2 + 2, Y = H - 40$.
-  - Synchronizes `input` visibility and focus state via `bedchathider$updateChatState()`.
+  - Redimensionne `leaveBedButton` de $200\text{px}$ à $98\text{px}$ à $X = W/2 - 100$.
+  - Ajoute le bouton de bascule `Button` de $98\text{px}$ à $X = W/2 + 2, Y = H - 40$.
+  - Synchronise la visibilité et le focus de `input` via `bedchathider$updateChatState()`.
 
 ### 2. `ChatScreenMixin` (`ChatScreen.class`)
-* **Target Method 1**: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
+* **Méthode cible** 1: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
   - `@At("HEAD")`, `cancellable = true`
-  - When `hideChat` is true on `InBedChatScreen`: calls `super.extractRenderState` and cancels `ChatScreen` rendering.
-* **Target Method 2**: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
+  - Lorsque `hideChat` est activé sur `InBedChatScreen` : appelle `super.extractRenderState` et annule le rendu de `ChatScreen`.
+* **Méthode cible** 2: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.keyPressed(event)` to disable chat typing and arrow navigation.
-* **Target Method 3**: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
+  - Redirige vers `super.keyPressed(event)` pour désactiver la saisie et les flèches directionnelles.
+* **Méthode cible** 3: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseClicked(event, doubleClick)` to disable clicking chat URLs.
-* **Target Method 4**: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
+  - Redirige vers `super.mouseClicked(event, doubleClick)` pour désactiver les clics sur les URL du chat.
+* **Méthode cible** 4: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseScrolled(x, y, scrollX, scrollY)` to disable log scrolling.
+  - Redirige vers `super.mouseScrolled(x, y, scrollX, scrollY)` pour désactiver le défilement de l'historique.
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Visibilité du Chat et Blocage d'Entrée|fr_fr-Chat-Visibility-and-Input-Blocking]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Visibilité du Chat et Blocage d'Entrée|fr_fr-Chat-Visibility-and-Input-Blocking]]

@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **Pernyataan Sumber Repositori**: Dokumentasi dalam Wiki ini mencerminkan **kondisi kode sumber terkini di repositori**, yang mungkin mencakup komit terbaru yang belum dirilis publik di CurseForge dan Modrinth.
 
 ---
 
@@ -27,24 +27,24 @@ Selamat datang di dokumentasi teknis resmi untuk Bed Chat Hider, dikembangkan de
 
 ## 🌟 Beranda - Feature Matrix
 
-| Feature | Description | Link |
+| Fitur | Deskripsi | Tautan |
 | :--- | :--- | :--- |
-| **🎛️ Tata Letak UI Layar Tempat Tidur** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[Tata Letak UI Layar Tempat Tidur\|id_id-Bed-Screen-UI-and-Layout]] |
-| **🛡️ Visibilitas Obrolan & Pemblokiran Input** | 4-Point Input Interception & Gating | [[Visibilitas Obrolan & Pemblokiran Input\|id_id-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 Sinergi dengan True Sleep** | Cinematic Sleep & Celestial Views | [[Sinergi dengan True Sleep\|id_id-True-Sleep-Synergy]] |
-| **🧠 Persistensi Status Sesi** | In-Memory Session Toggle State | [[Persistensi Status Sesi\|id_id-Session-State-Persistence]] |
-| **⚡ Desain Tanpa Dependensi** | Standalone Execution (No Fabric API needed) | [[Desain Tanpa Dependensi\|id_id-Zero-Dependency-Design]] |
-| **🛡️ Kompatibilitas Versi** | ModVersionGuard & Knot Safety | [[Kompatibilitas Versi\|id_id-Version-Compatibility]] |
-| **🚀 Performa & Optimasi Render** | Zero-Tick Overhead & GPU Savings | [[Performa & Optimasi Render\|id_id-Performance-and-Rendering]] |
+| **🎛️ Tata Letak UI Layar Tempat Tidur** | Matematika UI ($W/2 - 100$, $98\text{px}$, celah $4\text{px}$) | [[Tata Letak UI Layar Tempat Tidur\|id_id-Bed-Screen-UI-and-Layout]] |
+| **🛡️ Visibilitas Obrolan & Pemblokiran Input** | Intersepsi Input 4 Titik & Gating | [[Visibilitas Obrolan & Pemblokiran Input\|id_id-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 Sinergi dengan True Sleep** | Tidur Sinematik & Pemandangan Langit Indah | [[Sinergi dengan True Sleep\|id_id-True-Sleep-Synergy]] |
+| **🧠 Persistensi Status Sesi** | Status Toggle Sesi Tersimpan di Memori | [[Persistensi Status Sesi\|id_id-Session-State-Persistence]] |
+| **⚡ Desain Tanpa Dependensi** | Eksekusi Mandiri (Tanpa butuh Fabric API) | [[Desain Tanpa Dependensi\|id_id-Zero-Dependency-Design]] |
+| **🛡️ Kompatibilitas Versi** | ModVersionGuard & Keamanan Classloader Knot | [[Kompatibilitas Versi\|id_id-Version-Compatibility]] |
+| **🚀 Performa & Optimasi Render** | Beban Nol Tick & Efisiensi GPU | [[Performa & Optimasi Render\|id_id-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 Video Demonstrasi
+* [Video Demonstrasi YouTube](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 Navigasi
 
 * [[Kompatibilitas Versi|id_id-Version-Compatibility]]
 * [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]]

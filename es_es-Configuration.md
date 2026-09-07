@@ -1,21 +1,21 @@
 # ⚙️ Configuración y Opciones
 
-| Parameter | Specification |
+| Parámetro | Especificación |
 | :--- | :--- |
-| **Configuration Files** | `0` Disk Files (`config/` folder untouched) |
-| **Configuration GUI** | None needed (Plug-and-play in-bed toggle) |
-| **State Persistence Model** | In-Memory Session Storage (`BedChatHiderClient.hideChat`) |
-| **ModMenu Integration** | Displayed in mod list with metadata (no config screen needed) |
+| **Archivos de configuración** | `0` archivos en disco (carpeta `config/` intacta) |
+| **GUI de configuración** | No se necesita (botón integrado en la cama) |
+| **Modelo de persistencia** | Almacenamiento en memoria de sesión (`BedChatHiderClient.hideChat`) |
+| **Integración con ModMenu** | Se muestra en la lista de mods con metadatos (no necesita pantalla de config) |
 
 ---
 
 ## 📌 Zero-Configuration Architecture
 
-Bed Chat Hider is built on a **zero-configuration** philosophy:
-* No complex TOML, JSON, or YAML configuration files to maintain.
-* No need to edit files before playing; simply launch the game, enter a bed, and click the button.
-* Your toggle choice remains active throughout your entire game session.
+Bed Chat Hider se basa en una filosofía de **cero configuración**:
+* Sin archivos de configuración complejos de tipo TOML, JSON o YAML que mantener.
+* No es necesario editar archivos antes de jugar; simplemente inicia el juego, entra en una cama y haz clic en el botón.
+* Su elección de alternancia permanece activa durante toda la sesión de juego.
 
 ---
 
-*Related Pages*: [[Inicio|es_es-Home]] | [[Persistencia de Estado de Sesión|es_es-Session-State-Persistence]] | [[Diseño Sin Dependencias|es_es-Zero-Dependency-Design]]
+*Páginas relacionadas*: [[Inicio|es_es-Home]] | [[Persistencia de Estado de Sesión|es_es-Session-State-Persistence]] | [[Diseño Sin Dependencias|es_es-Zero-Dependency-Design]]

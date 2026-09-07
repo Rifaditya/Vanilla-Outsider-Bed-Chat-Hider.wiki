@@ -1,9 +1,9 @@
 # 🛠️ Environnement Développeur et Compilation
 
-| Parameter | Technical Details |
+| Paramètre | Détails techniques |
 | :--- | :--- |
-| **Target Java Version** | `Java 25` (Hotspot JDK 25) |
-| **Build Automation** | Gradle 9.3+ with Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
+| **Version cible de Java** | `Java 25` (Hotspot JDK 25) |
+| **Automatisation de build** | Gradle 9.3+ avec Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
 | **Minecraft Target** | `26.2` |
 | **Fabric Loader** | `0.19.3` |
 | **Fabric API (Build)** | `0.152.2+26.2` |
@@ -14,32 +14,32 @@
 ## 🚀 Step-by-Step Environment Setup
 
 ### 1. Prerequisites
-* Install **JDK 25** (e.g. Eclipse Adoptium Temurin 25).
+* Installez **JDK 25** (par exemple Eclipse Adoptium Temurin 25).
 * Configure `gradle.properties`:
   ```properties
   org.gradle.java.home=C:/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot
   ```
 
-### 2. Cloning the Repository
+### 2. Cloner le dépôt
 ```bash
 git clone https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider.git
 cd Vanilla-Outsider-Bed-Chat-Hider
 ```
 
-### 3. Compiling the Release JAR
+### 3. Compiler le JAR de publication
 ```bash
 ./gradlew build --no-daemon
 ```
-The compiled output JAR will be generated at `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
+Le fichier JAR compilé sera généré dans `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
 
-### 4. Running the Development Client
+### 4. Lancer le client de développement
 ```bash
 ./gradlew runClient --no-daemon
 ```
 
 ---
 
-## 📁 Source Code Directory Structure
+## 📁 Structure des répertoires du code source
 
 ```
 Vanilla-Outsider-Bed-Chat-Hider/
@@ -66,4 +66,4 @@ Vanilla-Outsider-Bed-Chat-Hider/
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Architecture et Analyse des Mixins|fr_fr-Architecture-and-Mixins]] | [[Compatibilité des Versions|fr_fr-Version-Compatibility]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Architecture et Analyse des Mixins|fr_fr-Architecture-and-Mixins]] | [[Compatibilité des Versions|fr_fr-Version-Compatibility]]

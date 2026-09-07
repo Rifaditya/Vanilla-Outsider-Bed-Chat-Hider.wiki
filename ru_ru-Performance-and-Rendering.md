@@ -1,23 +1,23 @@
 # 🚀 Производительность и рендеринг
 
-| Metric | Measured Impact |
+| Показатель | Измеренное влияние |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **Накладные расходы на тик** | $0.000\text{ мс/тик}$ (без слушателей тиков или фоновых потоков) |
+| **Время рендеринга кадра** | Чистое сокращение (примерно $-0.05\text{ мс/кадр}$ при скрытом чате) |
+| **Выделение памяти за тик** | $0\text{ байт/тик}$ (нулевое выделение на горячем пути) |
+| **Использование кучи** | $< 1\text{ КБ}$ статической памяти |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ Почему скрытие чата повышает производительность во время сна
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+В ванильном Minecraft каждый кадр, отображаемый во время сна, заставляет клиент:
+1. Извлекать глифы текста для всего видимого буфера истории чата.
+2. Растрировать полупрозрачный темный фон для поля ввода.
+3. Рендерить подсказки команд и анимацию курсора.
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+Перехватывая `extractRenderState` и отменяя рендеринг `ChatScreen` при скрытии, Bed Chat Hider полностью обходит эти вызовы отрисовки, обеспечивая более чистый график кадров и снижая нагрузку на GPU!
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]]

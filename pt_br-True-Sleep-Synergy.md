@@ -1,39 +1,39 @@
 # 🌌 Sinergia com True Sleep
 
-| Parameter | Technical Details |
+| Parâmetro | Detalhes técnicos |
 | :--- | :--- |
-| **Companion Mod** | **Vanilla Outsider: True Sleep** |
-| **Mod Synergy Type** | Celestial Visual De-cluttering & Time-Lapse Panorama |
-| **Platform Link** | [True Sleep on Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
-| **Sidedness** | Client-Only (Bed Chat Hider) + Server/Client (True Sleep) |
+| **Mod companheiro** | **Vanilla Outsider: True Sleep** |
+| **Tipo de sinergia do mod** | Limpeza visual celeste e panorama de lapso de tempo |
+| **Link da plataforma** | [True Sleep no Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
+| **Lado de execução** | Apenas cliente (Bed Chat Hider) + Servidor/Cliente (True Sleep) |
 
 ---
 
-## 🌟 The Vision of Vanilla Outsider Sleeping
+## 🌟 A visão de sono do Vanilla Outsider
 
-In Vanilla Minecraft, sleeping instantly fast-forwards the world while dimming the screen with a heavy black vignette and cluttering the view with the chat log and command input box.
+No Minecraft vanilla, dormir avança instantaneamente o mundo enquanto escurece a tela com uma vinheta preta pesada e polui a visão com o registro de chat e a caixa de entrada de comandos.
 
-When combining **Bed Chat Hider** with **True Sleep**:
-1. **True Sleep** accelerates time smoothly, simulating real astronomical celestial movement (sun setting, stars rotating, moon tracking across the sky, rain clouds rolling past).
-2. **Bed Chat Hider** clears the chat overlay, providing an uninterrupted cinematic window into the nighttime world!
+Ao combinar o **Bed Chat Hider** com o **True Sleep**:
+1. O **True Sleep** acelera o tempo suavemente, simulando o movimento celeste real (pôr do sol, estrelas girando, lua cruzando o céu, nuvens de chuva passando).
+2. O **Bed Chat Hider** limpa a sobreposição do chat, proporcionando uma janela cinematográfica sem obstruções para o mundo noturno!
 
 ---
 
-## 🖼️ Comparative Sleep Experience
+## 🖼️ Experiência comparativa de sono
 
-| Configuration | Sleep Visual Appearance | Chat Visibility | Aesthetic Quality |
+| Configuração | Aparência visual do sono | Visibilidade do chat | Qualidade estética |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Minecraft** | Black vignette fade, static freeze | Chat box visible | Standard Functional |
-| **Bed Chat Hider (Alone)** | Black vignette fade, static freeze | **Chat box hidden** | Clean Functional |
-| **Bed Chat Hider + True Sleep** | **Crystal clear sky, live time-lapse** | **Chat box hidden** | 🌟 **Cinematic Masterpiece** |
+| **Minecraft vanilla** | Vinheta preta gradativa, congelamento estático | Caixa de chat visível | Funcional padrão |
+| **Somente Bed Chat Hider** | Vinheta preta gradativa, congelamento estático | **Chat oculto** | Limpo e funcional |
+| **Bed Chat Hider + True Sleep** | **Céu cristalino, time-lapse ao vivo** | **Chat oculto** | 🌟 **Obra-prima cinematográfica** |
 
 ---
 
 ## 📸 Media Comparison
 
-* **With True Sleep & Chat Hidden**: Complete clarity of the nighttime sky and landscape.
-* **Without True Sleep & Chat Hidden**: Clean vanilla dark sleep background with zero chat obstruction.
+* **Com True Sleep e chat oculto**: Clareza total do céu noturno e da paisagem.
+* **Sem True Sleep e com chat oculto**: Fundo escuro vanilla limpo sem obstrução de chat.
 
 ---
 
-*Related Pages*: [[Início|pt_br-Home]] | [[Interface da Cama e Layout|pt_br-Bed-Screen-UI-and-Layout]] | [[Desempenho e Otimização de Renderização|pt_br-Performance-and-Rendering]]
+*Páginas relacionadas*: [[Início|pt_br-Home]] | [[Interface da Cama e Layout|pt_br-Bed-Screen-UI-and-Layout]] | [[Desempenho e Otimização de Renderização|pt_br-Performance-and-Rendering]]

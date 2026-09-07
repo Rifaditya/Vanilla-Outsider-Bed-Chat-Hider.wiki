@@ -1,6 +1,6 @@
 # 🧩 Arsitektur & Analisis Mixin
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
 | **Root Package** | `net.vanillaoutsider.bedchathider` |
 | **Mixin Configuration** | `vanilla-outsider-bed-chat-hider.mixins.json` |
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Class Architecture Overview
+## 🏛️ Ringkasan Arsitektur Kelas
 
 ```
                         [ BedChatHiderClient ]
@@ -21,36 +21,36 @@
        (Widget & Layout Injection)        (Input & Render Gating)
                   │                               │
                   ▼                               ▼
-     Reposition 'Leave Bed' &             Bypass chat rendering,
-     Inject 'Hide Chat' Button            keys, clicks, and scroll
+     Posisikan ulang 'Tinggalkan Tempat Tidur' & tombol 'Sembunyikan Obrolan' Lewati render obrolan, tombol keyboard, klik, dan scroll
+     
 ```
 
 ---
 
-## 🔍 Detailed Mixin Injection Inventory
+## 🔍 Inventaris Injeksi Mixin Terperinci
 
 ### 1. `InBedChatScreenMixin` (`InBedChatScreen.class`)
-* **Target Method**: `init()`
-* **Injection Point**: `@At("TAIL")`
-* **Actions**:
-  - Resizes `leaveBedButton` from $200\text{px}$ to $98\text{px}$ at $X = W/2 - 100$.
-  - Adds toggle `Button` of $98\text{px}$ at $X = W/2 + 2, Y = H - 40$.
-  - Synchronizes `input` visibility and focus state via `bedchathider$updateChatState()`.
+* **Metode Target**: `init()`
+* **Titik Injeksi**: `@At("TAIL")`
+* **Tindakan**:
+  - Mengubah ukuran `leaveBedButton` dari $200\text{px}$ menjadi $98\text{px}$ pada $X = W/2 - 100$.
+  - Menambahkan `Button` toggle berukuran $98\text{px}$ pada $X = W/2 + 2, Y = H - 40$.
+  - Menyelaraskan visibilitas kotak `input` dan status fokus via `bedchathider$updateChatState()`.
 
 ### 2. `ChatScreenMixin` (`ChatScreen.class`)
-* **Target Method 1**: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
+* **Metode Target** 1: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
   - `@At("HEAD")`, `cancellable = true`
-  - When `hideChat` is true on `InBedChatScreen`: calls `super.extractRenderState` and cancels `ChatScreen` rendering.
-* **Target Method 2**: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
+  - Saat `hideChat` bernilai true di `InBedChatScreen`: memanggil `super.extractRenderState` dan membatalkan rendering `ChatScreen`.
+* **Metode Target** 2: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.keyPressed(event)` to disable chat typing and arrow navigation.
-* **Target Method 3**: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
+  - Mengalihkan ke `super.keyPressed(event)` untuk menonaktifkan pengetikan teks dan tombol navigasi panah.
+* **Metode Target** 3: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseClicked(event, doubleClick)` to disable clicking chat URLs.
-* **Target Method 4**: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
+  - Mengalihkan ke `super.mouseClicked(event, doubleClick)` untuk mencegah klik URL tautan obrolan.
+* **Metode Target** 4: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseScrolled(x, y, scrollX, scrollY)` to disable log scrolling.
+  - Mengalihkan ke `super.mouseScrolled(x, y, scrollX, scrollY)` untuk menonaktifkan gulir riwayat obrolan.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]]

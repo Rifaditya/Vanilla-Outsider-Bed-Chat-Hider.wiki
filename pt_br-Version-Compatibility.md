@@ -1,29 +1,29 @@
 # 🧭 Compatibilidade de Versões
 
-| Technical Parameter | Specification |
+| Parâmetro técnico | Especificação |
 | :--- | :--- |
-| **Minecraft Release Era** | **Modern Sovereign Era (`MC 26.2+`)** |
-| **Target Version Dependency** | `minecraft: >=26.2-` (Open-Ended Forward Compatible) |
+| **Era do Minecraft** | **Era Soberana Moderna (`MC 26.2+`)** |
+| **Dependência de versão de destino** | `minecraft: >=26.2-` (compatibilidade futura aberta) |
 | **Fabric Loader Requirement** | `fabricloader: >=0.16.9` |
-| **Java Development Kit** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
-| **Runtime Dependencies** | **Zero Runtime Dependencies** (Fabric API NOT required) |
-| **Build Tooling** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
-| **Active Version Policy** | **1 JAR for 1 Version** (Current active release focus) |
+| **Kit de desenvolvimento Java** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
+| **Dependências em execução** | **Zero dependências** (Fabric API NÃO necessária) |
+| **Ferramentas de build** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
+| **Política de versão ativa** | **1 JAR para 1 Versão** (foco no lançamento ativo atual) |
 
 ---
 
-## 📌 Sovereign Era Version Policy
+## 📌 Política de versões da Era Soberana
 
-Vanilla Outsider: Bed Chat Hider adheres strictly to the **1 JAR for 1 Version** development standard:
-* Active development and bug fixes are focused exclusively on the latest target release drop (`Minecraft 26.2+`).
-* When a major new annual drop is released (e.g. 26.3), the older version branch is cleanly archived without legacy backport cycles.
-* Thanks to open-ended bounds (`>=26.2-`), compatible point releases run seamlessly without requiring artificial mod updates.
+Vanilla Outsider: Bed Chat Hider adere estritamente ao padrão de desenvolvimento **1 JAR para 1 Versão**:
+* O desenvolvimento ativo e correções de bugs estão focados exclusivamente no lançamento de destino mais recente (`Minecraft 26.2+`).
+* Quando uma nova grande atualização anual é lançada (ex: 26.3), a ramificação da versão antiga é arquivada de forma limpa, sem ciclos de backport.
+* Graças aos limites abertos (`>=26.2-`), versões secundárias compatíveis funcionam perfeitamente sem exigir atualizações artificiais do mod.
 
 ---
 
 ## 🛡️ ModVersionGuard Architecture
 
-To protect world saves and guarantee crash-free startup, Bed Chat Hider includes zero-dependency runtime class verification:
+Para proteger os salvamentos do mundo e garantir uma inicialização livre de falhas, o Bed Chat Hider inclui verificação de classes em tempo de execução sem dependências:
 
 ```
                   [ Game Launch / Mod Init ]
@@ -50,13 +50,13 @@ To protect world saves and guarantee crash-free startup, Bed Chat Hider includes
 ModVersionGuard.checkClass("Bed Chat Hider", "net.minecraft.client.gui.screens.ChatScreen");
 ```
 
-If an incompatible game runtime is detected, execution halts safely with an explicit ASCII diagnostic banner rather than causing silent chunk corruption or cryptic bytecode crashes.
+Se um ambiente de jogo incompatível for detectado, a execução é interrompida com segurança com um banner de diagnóstico ASCII explícito.
 
 ---
 
 ## 📊 Compatibility Matrix
 
-| Minecraft Version | Mod Release | Fabric Loader | Java Target | Fabric API Runtime | Support Status |
+| Versão do Minecraft | Lançamento do mod | Fabric Loader | Destino Java | Tempo de execução do Fabric API | Status de suporte |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **26.2** | `1.0.4+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟢 **Active / Supported** |
 | **26.2** | `1.0.3+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟡 Archived |
@@ -66,4 +66,4 @@ If an incompatible game runtime is detected, execution halts safely with an expl
 
 ---
 
-*Related Pages*: [[Início|pt_br-Home]] | [[Design Sem Dependências|pt_br-Zero-Dependency-Design]] | [[Configuração de Desenvolvedor e Compilação|pt_br-Developer-Setup-and-Building]]
+*Páginas relacionadas*: [[Início|pt_br-Home]] | [[Design Sem Dependências|pt_br-Zero-Dependency-Design]] | [[Configuração de Desenvolvedor e Compilação|pt_br-Developer-Setup-and-Building]]

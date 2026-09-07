@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **リポジトリソースコードに関する免責事項**: 本 Wiki の技術ドキュメントは**リポジトリ内の最新ソースコード状態**を反映しており、CurseForge や Modrinth での一般公開ビルドに先駆けた最新コミットや開発中の機能を含む場合があります。
 
 ---
 
@@ -27,24 +27,24 @@ Vanilla Outsider: Bed Chat Hider の公式技術ドキュメントへようこ�
 
 ## 🌟 ホーム - Feature Matrix
 
-| Feature | Description | Link |
+| 主な機能 | 説明 | リンク |
 | :--- | :--- | :--- |
-| **🎛️ ベッド画面UIとレイアウト** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[ベッド画面UIとレイアウト\|ja_jp-Bed-Screen-UI-and-Layout]] |
-| **🛡️ チャット表示と入力ブロック** | 4-Point Input Interception & Gating | [[チャット表示と入力ブロック\|ja_jp-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 True Sleepとの相乗効果** | Cinematic Sleep & Celestial Views | [[True Sleepとの相乗効果\|ja_jp-True-Sleep-Synergy]] |
-| **🧠 セッション状態の保持** | In-Memory Session Toggle State | [[セッション状態の保持\|ja_jp-Session-State-Persistence]] |
-| **⚡ ゼロ依存アーキテクチャ** | Standalone Execution (No Fabric API needed) | [[ゼロ依存アーキテクチャ\|ja_jp-Zero-Dependency-Design]] |
-| **🛡️ バージョン互換性** | ModVersionGuard & Knot Safety | [[バージョン互換性\|ja_jp-Version-Compatibility]] |
-| **🚀 パフォーマンスと描画最適化** | Zero-Tick Overhead & GPU Savings | [[パフォーマンスと描画最適化\|ja_jp-Performance-and-Rendering]] |
+| **🎛️ ベッド画面UIとレイアウト** | UI 座標計算 ($W/2 - 100$, $98\text{px}$, $4\text{px}$ 間隔) | [[ベッド画面UIとレイアウト\|ja_jp-Bed-Screen-UI-and-Layout]] |
+| **🛡️ チャット表示と入力ブロック** | 4点入力インターセプトとゲーティング | [[チャット表示と入力ブロック\|ja_jp-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 True Sleepとの相乗効果** | シネマティック睡眠と美しい天体観測 | [[True Sleepとの相乗効果\|ja_jp-True-Sleep-Synergy]] |
+| **🧠 セッション状態の保持** | インメモリセッション切り替え状態の保持 | [[セッション状態の保持\|ja_jp-Session-State-Persistence]] |
+| **⚡ ゼロ依存アーキテクチャ** | 単体動作 (Fabric API 不要) | [[ゼロ依存アーキテクチャ\|ja_jp-Zero-Dependency-Design]] |
+| **🛡️ バージョン互換性** | ModVersionGuard と Knot クラスロード保護 | [[バージョン互換性\|ja_jp-Version-Compatibility]] |
+| **🚀 パフォーマンスと描画最適化** | Tick オーバーヘッド皆無・GPU 描画負荷削減 | [[パフォーマンスと描画最適化\|ja_jp-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 紹介動画
+* [YouTube 紹介動画](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 ナビゲーション
 
 * [[バージョン互換性|ja_jp-Version-Compatibility]]
 * [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]]

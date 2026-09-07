@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **倉庫原始碼聲明**：本 Wiki 中的技術文件反映了**代碼倉庫的當前原始碼狀態**，可能包含先於 CurseForge 與 Modrinth 公開發布版本的最新未發布提交或開發中功能。
 
 ---
 
@@ -27,24 +27,24 @@
 
 ## 🌟 首頁面板 - Feature Matrix
 
-| Feature | Description | Link |
+| 核心特性 | 功能描述 | 文檔連結 |
 | :--- | :--- | :--- |
-| **🎛️ 睡眠界面佈局與座標計算** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[睡眠界面佈局與座標計算\|zh_tw-Bed-Screen-UI-and-Layout]] |
-| **🛡️ 聊天可見性與輸入攔截** | 4-Point Input Interception & Gating | [[聊天可見性與輸入攔截\|zh_tw-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 與 True Sleep 的視覺協同** | Cinematic Sleep & Celestial Views | [[與 True Sleep 的視覺協同\|zh_tw-True-Sleep-Synergy]] |
-| **🧠 工作階段狀態與記憶體持久化** | In-Memory Session Toggle State | [[工作階段狀態與記憶體持久化\|zh_tw-Session-State-Persistence]] |
-| **⚡ 零依賴架構設計** | Standalone Execution (No Fabric API needed) | [[零依賴架構設計\|zh_tw-Zero-Dependency-Design]] |
-| **🛡️ 版本相容性與生命週期** | ModVersionGuard & Knot Safety | [[版本相容性與生命週期\|zh_tw-Version-Compatibility]] |
-| **🚀 效能開銷與渲染最佳化** | Zero-Tick Overhead & GPU Savings | [[效能開銷與渲染最佳化\|zh_tw-Performance-and-Rendering]] |
+| **🎛️ 睡眠界面佈局與座標計算** | 介面數學座標 ($W/2 - 100$, $98\text{px}$, $4\text{px}$ 間距) | [[睡眠界面佈局與座標計算\|zh_tw-Bed-Screen-UI-and-Layout]] |
+| **🛡️ 聊天可見性與輸入攔截** | 四點輸入攔截與門控機制 | [[聊天可見性與輸入攔截\|zh_tw-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 與 True Sleep 的視覺協同** | 電影級沉浸睡眠與天體視野 | [[與 True Sleep 的視覺協同\|zh_tw-True-Sleep-Synergy]] |
+| **🧠 工作階段狀態與記憶體持久化** | 記憶體級會話開關狀態持久化 | [[工作階段狀態與記憶體持久化\|zh_tw-Session-State-Persistence]] |
+| **⚡ 零依賴架構設計** | 獨立運行 (無需 Fabric API) | [[零依賴架構設計\|zh_tw-Zero-Dependency-Design]] |
+| **🛡️ 版本相容性與生命週期** | ModVersionGuard 與 Knot 類別載入安全 | [[版本相容性與生命週期\|zh_tw-Version-Compatibility]] |
+| **🚀 效能開銷與渲染最佳化** | 零 Tick 開銷與 GPU 渲染節省 | [[效能開銷與渲染最佳化\|zh_tw-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 演示影片
+* [YouTube 演示影片](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 目錄導覽
 
 * [[版本相容性與生命週期|zh_tw-Version-Compatibility]]
 * [[睡眠界面佈局與座標計算|zh_tw-Bed-Screen-UI-and-Layout]]

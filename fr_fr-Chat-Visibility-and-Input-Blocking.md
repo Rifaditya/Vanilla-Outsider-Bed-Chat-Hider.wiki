@@ -1,6 +1,6 @@
 # 🛡️ Visibilité du Chat et Blocage d'Entrée
 
-| Parameter | Technical Details |
+| Paramètre | Détails techniques |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`ChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/ChatScreenMixin.java) |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔄 State Machine Lifecycle
+## 🔄 Cycle de vie de la machine à états
 
 ```
                  [ User Clicks 'Hide Chat' ]
@@ -32,20 +32,20 @@
 
 ---
 
-## 🛡️ 4-Point Input Interception Breakdown
+## 🛡️ Détail de l'interception d'entrée en 4 points
 
-When chat is hidden, `ChatScreenMixin` intercepts 4 critical input pathways to prevent background ghost typing or accidental link clicking:
+Lorsque le chat est masqué, `ChatScreenMixin` intercepte 4 voies de saisie critiques pour éviter la saisie fantôme en arrière-plan ou les clics accidentels sur des liens :
 
-| Intercepted Method | Vanilla Behavior | Bed Chat Hider Action (When Hidden) | Result |
+| Méthode interceptée | Comportement vanilla | Action du mod si masqué | Résultat |
 | :--- | :--- | :--- | :--- |
-| `extractRenderState` | Renders chat background, history text, and command suggestions. | Invokes `super.extractRenderState` and executes `ci.cancel()`. | Chat text and background box are completely invisible. |
-| `keyPressed` | Types characters into `input`, autocompletes commands, cycles history. | Returns `cir.setReturnValue(super.keyPressed(event))`. | Typing and arrow cycling are disabled; `Escape` closes screen normally. |
-| `mouseClicked` | Clicks chat text URLs, suggestions, or chat log selection. | Returns `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Chat selection disabled; GUI buttons (`Leave Bed`, `Show Chat`) work cleanly. |
-| `mouseScrolled` | Scrolls chat log history up and down. | Returns `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Log scrolling disabled; screen remains static. |
+| `extractRenderState` | Rend l'arrière-plan du chat, le texte d'historique et les suggestions de commandes. | Appelle `super.extractRenderState` et exécute `ci.cancel()`. | Le texte du chat et la boîte d'arrière-plan sont totalement invisibles. |
+| `keyPressed` | Saisit des caractères dans `input`, complète les commandes, parcourt l'historique. | Retourne `cir.setReturnValue(super.keyPressed(event))`. | Saisie et flèches désactivées ; `Échap` ferme l'écran normalement. |
+| `mouseClicked` | Clique sur les URL du chat, suggestions ou sélection de journal. | Retourne `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Sélection désactivée ; les boutons d'interface (`Quitter le lit`, `Afficher le chat`) fonctionnent normalement. |
+| `mouseScrolled` | Fait défiler l'historique du chat de haut en bas. | Retourne `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Défilement désactivé ; l'écran reste statique. |
 
 ---
 
-## 💻 Source Code Verification
+## 💻 Vérification du code source
 
 ```java
 // Sourced from ChatScreenMixin.java
@@ -67,4 +67,4 @@ private void onKeyPressed(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
 
 ---
 
-*Related Pages*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Architecture et Analyse des Mixins|fr_fr-Architecture-and-Mixins]]
+*Pages connexes*: [[Accueil|fr_fr-Home]] | [[Interface et Disposition du Lit|fr_fr-Bed-Screen-UI-and-Layout]] | [[Architecture et Analyse des Mixins|fr_fr-Architecture-and-Mixins]]

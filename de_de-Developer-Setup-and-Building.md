@@ -1,9 +1,9 @@
 # 🛠️ Entwickler-Setup & Build-Anleitung
 
-| Parameter | Technical Details |
+| Parameter | Technische Details |
 | :--- | :--- |
-| **Target Java Version** | `Java 25` (Hotspot JDK 25) |
-| **Build Automation** | Gradle 9.3+ with Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
+| **Java-Zielversion** | `Java 25` (Hotspot JDK 25) |
+| **Build-Automatisierung** | Gradle 9.3+ mit Loom 1.15+ (`id 'net.fabricmc.fabric-loom'`) |
 | **Minecraft Target** | `26.2` |
 | **Fabric Loader** | `0.19.3` |
 | **Fabric API (Build)** | `0.152.2+26.2` |
@@ -14,32 +14,32 @@
 ## 🚀 Step-by-Step Environment Setup
 
 ### 1. Prerequisites
-* Install **JDK 25** (e.g. Eclipse Adoptium Temurin 25).
+* Installieren Sie **JDK 25** (z. B. Eclipse Adoptium Temurin 25).
 * Configure `gradle.properties`:
   ```properties
   org.gradle.java.home=C:/Program Files/Eclipse Adoptium/jdk-25.0.3.9-hotspot
   ```
 
-### 2. Cloning the Repository
+### 2. Klonen des Repositorys
 ```bash
 git clone https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider.git
 cd Vanilla-Outsider-Bed-Chat-Hider
 ```
 
-### 3. Compiling the Release JAR
+### 3. Kompilieren der Release-JAR
 ```bash
 ./gradlew build --no-daemon
 ```
-The compiled output JAR will be generated at `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar`.
+Die kompilierte Ausgabe-JAR wird unter `build/libs/vanilla-outsider-bed-chat-hider-1.0.4+26.2.jar` generiert.
 
-### 4. Running the Development Client
+### 4. Ausführen des Entwicklungsclients
 ```bash
 ./gradlew runClient --no-daemon
 ```
 
 ---
 
-## 📁 Source Code Directory Structure
+## 📁 Verzeichnisstruktur des Quellcodes
 
 ```
 Vanilla-Outsider-Bed-Chat-Hider/
@@ -66,4 +66,4 @@ Vanilla-Outsider-Bed-Chat-Hider/
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]] | [[Versionskompatibilität|de_de-Version-Compatibility]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]] | [[Versionskompatibilität|de_de-Version-Compatibility]]

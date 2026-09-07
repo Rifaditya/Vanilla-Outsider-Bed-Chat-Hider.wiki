@@ -1,6 +1,6 @@
 # 🧩 代码架构与 Mixin 注入剖析
 
-| Parameter | Technical Details |
+| 参数 | 技术规格 |
 | :--- | :--- |
 | **Root Package** | `net.vanillaoutsider.bedchathider` |
 | **Mixin Configuration** | `vanilla-outsider-bed-chat-hider.mixins.json` |
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Class Architecture Overview
+## 🏛️ 类架构总览
 
 ```
                         [ BedChatHiderClient ]
@@ -21,36 +21,36 @@
        (Widget & Layout Injection)        (Input & Render Gating)
                   │                               │
                   ▼                               ▼
-     Reposition 'Leave Bed' &             Bypass chat rendering,
-     Inject 'Hide Chat' Button            keys, clicks, and scroll
+     重定位“离开床”并注入“隐藏聊天”按钮                 绕过聊天渲染、按键、点击与滚轮交互
+     
 ```
 
 ---
 
-## 🔍 Detailed Mixin Injection Inventory
+## 🔍 Mixin 注入清单详情
 
 ### 1. `InBedChatScreenMixin` (`InBedChatScreen.class`)
-* **Target Method**: `init()`
-* **Injection Point**: `@At("TAIL")`
-* **Actions**:
-  - Resizes `leaveBedButton` from $200\text{px}$ to $98\text{px}$ at $X = W/2 - 100$.
-  - Adds toggle `Button` of $98\text{px}$ at $X = W/2 + 2, Y = H - 40$.
-  - Synchronizes `input` visibility and focus state via `bedchathider$updateChatState()`.
+* **目标方法**: `init()`
+* **注入位置**: `@At("TAIL")`
+* **执行操作**:
+  - 将 `leaveBedButton` 宽度由 $200\text{px}$ 调整为 $98\text{px}$，坐标位于 $X = W/2 - 100$。
+  - 在 $X = W/2 + 2, Y = H - 40$ 处注入 $98\text{px}$ 的切换 `Button`。
+  - 通过 `bedchathider$updateChatState()` 协同更新 `input` 输入框可见性与焦点状态。
 
 ### 2. `ChatScreenMixin` (`ChatScreen.class`)
-* **Target Method 1**: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
+* **目标方法** 1: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
   - `@At("HEAD")`, `cancellable = true`
-  - When `hideChat` is true on `InBedChatScreen`: calls `super.extractRenderState` and cancels `ChatScreen` rendering.
-* **Target Method 2**: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
+  - 当 `InBedChatScreen` 的 `hideChat` 为 true 时：调用 `super.extractRenderState` 并取消 `ChatScreen` 渲染。
+* **目标方法** 2: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.keyPressed(event)` to disable chat typing and arrow navigation.
-* **Target Method 3**: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
+  - 重定向至 `super.keyPressed(event)`，屏蔽文本输入与光标导航。
+* **目标方法** 3: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseClicked(event, doubleClick)` to disable clicking chat URLs.
-* **Target Method 4**: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
+  - 重定向至 `super.mouseClicked(event, doubleClick)`，屏蔽聊天栏链接点击。
+* **目标方法** 4: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseScrolled(x, y, scrollX, scrollY)` to disable log scrolling.
+  - 重定向至 `super.mouseScrolled(x, y, scrollX, scrollY)`，屏蔽聊天记录滚轮滚动。
 
 ---
 
-*Related Pages*: [[首页面板|zh_cn-Home]] | [[睡眠界面布局与坐标计算|zh_cn-Bed-Screen-UI-and-Layout]] | [[聊天可见性与输入拦截|zh_cn-Chat-Visibility-and-Input-Blocking]]
+*相关页面*: [[首页面板|zh_cn-Home]] | [[睡眠界面布局与坐标计算|zh_cn-Bed-Screen-UI-and-Layout]] | [[聊天可见性与输入拦截|zh_cn-Chat-Visibility-and-Input-Blocking]]

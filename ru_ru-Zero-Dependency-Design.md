@@ -1,21 +1,21 @@
 # ⚡ Архитектура без зависимостей
 
-| Parameter | Technical Details |
+| Параметр | Технические детали |
 | :--- | :--- |
 | **Runtime Dependencies** | **Zero Runtime Dependencies** (`fabricloader: >=0.16.9`, `minecraft: >=26.2-`, `java: >=25`) |
-| **Fabric API at Runtime** | **Not Required** (Removed in v1.0.2) |
-| **JAR File Size** | Minimal footprint (~528 KB) |
-| **Modpack Mod Count** | Standalone plug-and-play |
+| **Fabric API во время работы** | **Не требуется** (удален в v1.0.2) |
+| **Размер файла JAR** | Минимальный размер (~528 КБ) |
+| **Счетчик модов в сборке** | Автономная работа (plug-and-play) |
 
 ---
 
-## 🎯 The Philosophy of Zero Runtime Dependencies
+## 🎯 Философия нулевых зависимостей во время выполнения
 
-Many quality-of-life mods unnecessarily depend on heavy runtime library bundles. Bed Chat Hider achieves complete functionality using only vanilla Minecraft GUI classes and standard Fabric Loader entrypoints:
-1. **Zero Version Conflicts**: No crashes caused by mismatched Fabric API sub-module versions.
-2. **Instant Loading**: Zero dependency graph resolution delay during client initialization.
-3. **Universal Modpack Fit**: Can be dropped into any client instance regardless of installed mod framework versions.
+Многие моды для удобства излишне зависят от тяжелых библиотек времени выполнения. Bed Chat Hider обеспечивает полную функциональность, используя только ванильные классы GUI Minecraft и стандартные точки входа Fabric Loader:
+1. **Ноль конфликтов версий**: Никаких сбоев из-за несовпадения версий подмодулей Fabric API.
+2. **Мгновенная загрузка**: Нулевая задержка разрешения графа зависимостей при инициализации клиента.
+3. **Универсальность для сборок**: Можно поместить в любой клиент независимо от версий установленных фреймворков модов.
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Совместимость версий|ru_ru-Version-Compatibility]] | [[Настройка среды разработки и сборка|ru_ru-Developer-Setup-and-Building]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Совместимость версий|ru_ru-Version-Compatibility]] | [[Настройка среды разработки и сборка|ru_ru-Developer-Setup-and-Building]]

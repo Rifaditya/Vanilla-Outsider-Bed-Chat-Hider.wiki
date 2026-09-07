@@ -1,21 +1,21 @@
 # 📜 Reglas de Juego (GameRules)
 
-| Parameter | Policy & Scope |
+| Parámetro | Política y alcance |
 | :--- | :--- |
 | **Mod Category** | **Pure Client-Side Quality-of-Life Mod** |
-| **Registered Custom GameRules** | `0` (Zero server-side rules) |
-| **Server Interaction** | None (Client-local UI modification only) |
-| **Multiplayer Compatibility** | Fully compatible with 100% vanilla and modded servers |
+| **GameRules personalizadas registradas** | `0` (cero reglas del lado del servidor) |
+| **Interacción con el servidor** | Ninguna (solo modificación de UI local del cliente) |
+| **Compatibilidad multijugador** | Totalmente compatible con servidores 100% vainilla y modificados |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Política de ausencia y alcance de diseño
 
-Bed Chat Hider intentionally registers **no custom GameRules**:
-* The mod operates purely inside the client's screen renderer (`InBedChatScreen` and `ChatScreen`).
-* Server gameplay rules regarding sleeping (such as `playersSleepingPercentage` or `doDaylightCycle`) remain 100% untouched and function normally.
-* Players can connect to any vanilla or modded dedicated server with Bed Chat Hider installed on their client without needing server-side support or permissions.
+Bed Chat Hider intencionalmente **no registra GameRules personalizadas**:
+* El mod opera exclusivamente dentro del renderizador de pantallas del cliente (`InBedChatScreen` y `ChatScreen`).
+* Las reglas de juego del servidor sobre dormir (como `playersSleepingPercentage` o `doDaylightCycle`) permanecen 100% intactas y funcionan normalmente.
+* Los jugadores pueden conectarse a cualquier servidor dedicado vainilla o modificado con Bed Chat Hider instalado en su cliente sin necesidad de soporte o permisos del servidor.
 
 ---
 
-*Related Pages*: [[Inicio|es_es-Home]] | [[Comandos y Política de Ausencia|es_es-Commands]] | [[Configuración y Opciones|es_es-Configuration]]
+*Páginas relacionadas*: [[Inicio|es_es-Home]] | [[Comandos y Política de Ausencia|es_es-Commands]] | [[Configuración y Opciones|es_es-Configuration]]

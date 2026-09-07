@@ -1,12 +1,12 @@
 # 🧠 Persistencia de Estado de Sesión
 
-| Parameter | Technical Details |
+| Parámetro | Detalles técnicos |
 | :--- | :--- |
-| **Storage Mechanism** | Static In-Memory Field (`BedChatHiderClient.hideChat`) |
+| **Mecanismo de almacenamiento** | Campo estático en memoria (`BedChatHiderClient.hideChat`) |
 | **Data Type** | `boolean` (Default: `false`) |
-| **Disk Footprint** | $0\text{ bytes}$ (No JSON / NBT files generated) |
-| **Session Lifetime** | Persists across all bed entries during current game launch |
-| **Reset Trigger** | Full game client restart |
+| **Ocupación en disco** | $0\text{ bytes}$ (no se generan archivos JSON / NBT) |
+| **Vida útil de la sesión** | Persiste durante todas las entradas a la cama en la sesión actual |
+| **Disparador de restablecimiento** | Reinicio completo del cliente del juego |
 
 ---
 
@@ -29,10 +29,10 @@
 
 ## 💡 Why Zero-Disk Persistence?
 
-1. **Zero Disk I/O Overhead**: Eliminates unnecessary file reads/writes on every sleep cycle.
-2. **Zero Corruption Risk**: No config file to become corrupted, desynchronized, or locked by filesystem errors.
-3. **Session Agility**: Players can adjust their preference dynamically per gaming session without hunting through config folders.
+1. **Cero sobrecarga de E/S de disco**: Elimina lecturas y escrituras innecesarias en cada ciclo de sueño.
+2. **Cero riesgo de corrupción**: No hay archivos de configuración que puedan corromperse, desincronizarse o bloquearse.
+3. **Agilidad en la sesión**: Los jugadores pueden ajustar su preferencia dinámicamente por sesión de juego sin rebuscar en carpetas de configuración.
 
 ---
 
-*Related Pages*: [[Inicio|es_es-Home]] | [[Configuración y Opciones|es_es-Configuration]] | [[Diseño Sin Dependencias|es_es-Zero-Dependency-Design]]
+*Páginas relacionadas*: [[Inicio|es_es-Home]] | [[Configuración y Opciones|es_es-Configuration]] | [[Diseño Sin Dependencias|es_es-Zero-Dependency-Design]]

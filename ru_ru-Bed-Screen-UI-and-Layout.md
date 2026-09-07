@@ -1,12 +1,12 @@
 # 🎛️ Интерфейс экрана сна
 
-| Parameter | Technical Details |
+| Параметр | Технические детали |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.InBedChatScreen` |
 | **Superclass** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`InBedChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/InBedChatScreenMixin.java) |
-| **Injection Point** | `@Inject(method = "init", at = @At("TAIL"))` |
-| **Button Width** | $98\text{ px}$ (Left: Leave Bed, Right: Toggle Chat) |
+| **Точка инъекции** | `@Inject(method = "init", at = @At("TAIL"))` |
+| **Ширина кнопки** | $98\text{ px}$ (Слева: Встать с постели, Справа: Переключить чат) |
 | **Button Height** | $20\text{ px}$ |
 | **Button Gap** | $4\text{ px}$ |
 | **Vertical Anchor** | $Y = H - 40\text{ px}$ |
@@ -14,22 +14,22 @@
 
 ---
 
-## 🎮 Player Interaction Workflow
+## 🎮 Процесс взаимодействия игрока
 
-When a player enters a bed:
-1. Minecraft opens `InBedChatScreen`.
-2. By default in vanilla, a single wide **Leave Bed** button ($200\text{px}$ wide) sits at screen bottom.
-3. Bed Chat Hider dynamically resizes the **Leave Bed** button to $98\text{px}$ and adds a matching $98\text{px}$ **Hide Chat** / **Show Chat** button next to it.
-4. Clicking the toggle button flips the in-memory state, immediately refreshing all widgets without closing the screen or waking the player up.
+Когда игрок ложится в постель:
+1. Minecraft открывает интерфейс `InBedChatScreen`.
+2. По умолчанию в ванили внизу экрана находится одна широкая кнопка **Встать с постели** (шириной $200\text{px}$).
+3. Bed Chat Hider динамически изменяет размер кнопки **Встать с постели** до $98\text{px}$ и добавляет рядом кнопку $98\text{px}$ **Скрыть чат** / **Показать чат**.
+4. Нажатие кнопки переключения изменяет состояние в памяти, мгновенно обновляя все виджеты без закрытия экрана или пробуждения игрока.
 
 ---
 
-## 📐 Coordinate Geometry & Split Math
+## 📐 Геометрия координат и математика разделения
 
-Vanilla Minecraft calculates the single button position as:
+Ванильный Minecraft рассчитывает положение единственной кнопки следующим образом:
 $$X_{\text{vanilla}} = \frac{W}{2} - 100, \quad \text{Width} = 200, \quad Y = H - 40$$
 
-Bed Chat Hider decomposes this $200\text{px}$ span into a symmetrical dual-button cluster with a $4\text{px}$ center divide:
+Bed Chat Hider разделяет этот диапазон в $200\text{px}$ на симметричную пару кнопок с зазором $4\text{px}$ по центру:
 
 $$\text{Leave Bed Button: } X_1 = \frac{W}{2} - 100, \quad \text{Width}_1 = 98, \quad Y_1 = H - 40$$
 $$\text{Center Gap: } \Delta X = 4\text{ px}$$
@@ -39,9 +39,9 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 🖼️ Visual ASCII Screen Layout
+## 🖼️ Визуальная схема экрана в ASCII
 
-### Vanilla Sleep Screen:
+### Ванильный экран сна:
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -53,7 +53,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Visible):
+### Экран сна Bed Chat Hider (чат видим):
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -65,7 +65,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Hidden):
+### Экран сна Bed Chat Hider (чат скрыт):
 ```
 +-------------------------------------------------------------+
 |                                                             |
@@ -78,7 +78,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 💻 Technical Code Implementation
+## 💻 Техническая реализация в коде
 
 ```java
 // Sourced from InBedChatScreenMixin.java
@@ -104,4 +104,4 @@ private void onInit(CallbackInfo ci) {
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]] | [[Архитектура и Mixin-инъекции|ru_ru-Architecture-and-Mixins]]

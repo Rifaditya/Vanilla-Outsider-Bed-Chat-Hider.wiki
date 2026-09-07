@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **仓库源码声明**：本 Wiki 中的技术文档反映了**代码仓库的当前源码状态**，可能包含先于 CurseForge 与 Modrinth 公开发布版本的最新未发布提交或开发中功能。
 
 ---
 
@@ -27,24 +27,24 @@
 
 ## 🌟 首页面板 - Feature Matrix
 
-| Feature | Description | Link |
+| 核心特性 | 功能描述 | 文档链接 |
 | :--- | :--- | :--- |
-| **🎛️ 睡眠界面布局与坐标计算** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[睡眠界面布局与坐标计算\|zh_cn-Bed-Screen-UI-and-Layout]] |
-| **🛡️ 聊天可见性与输入拦截** | 4-Point Input Interception & Gating | [[聊天可见性与输入拦截\|zh_cn-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 与 True Sleep 的视觉协同** | Cinematic Sleep & Celestial Views | [[与 True Sleep 的视觉协同\|zh_cn-True-Sleep-Synergy]] |
-| **🧠 会话状态与内存持久化** | In-Memory Session Toggle State | [[会话状态与内存持久化\|zh_cn-Session-State-Persistence]] |
-| **⚡ 零依赖架构设计** | Standalone Execution (No Fabric API needed) | [[零依赖架构设计\|zh_cn-Zero-Dependency-Design]] |
-| **🛡️ 版本兼容性与生命周期** | ModVersionGuard & Knot Safety | [[版本兼容性与生命周期\|zh_cn-Version-Compatibility]] |
-| **🚀 性能开销与渲染优化** | Zero-Tick Overhead & GPU Savings | [[性能开销与渲染优化\|zh_cn-Performance-and-Rendering]] |
+| **🎛️ 睡眠界面布局与坐标计算** | 界面数学坐标 ($W/2 - 100$, $98\text{px}$, $4\text{px}$ 间隙) | [[睡眠界面布局与坐标计算\|zh_cn-Bed-Screen-UI-and-Layout]] |
+| **🛡️ 聊天可见性与输入拦截** | 四点输入拦截与门控机制 | [[聊天可见性与输入拦截\|zh_cn-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 与 True Sleep 的视觉协同** | 电影级沉浸睡眠与天体视野 | [[与 True Sleep 的视觉协同\|zh_cn-True-Sleep-Synergy]] |
+| **🧠 会话状态与内存持久化** | 内存级会话开关状态持久化 | [[会话状态与内存持久化\|zh_cn-Session-State-Persistence]] |
+| **⚡ 零依赖架构设计** | 独立运行 (无需 Fabric API) | [[零依赖架构设计\|zh_cn-Zero-Dependency-Design]] |
+| **🛡️ 版本兼容性与生命周期** | ModVersionGuard 与 Knot 类加载安全 | [[版本兼容性与生命周期\|zh_cn-Version-Compatibility]] |
+| **🚀 性能开销与渲染优化** | 零 Tick 开销与 GPU 渲染节约 | [[性能开销与渲染优化\|zh_cn-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 演示视频
+* [YouTube 演示视频](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 目录导航
 
 * [[版本兼容性与生命周期|zh_cn-Version-Compatibility]]
 * [[睡眠界面布局与坐标计算|zh_cn-Bed-Screen-UI-and-Layout]]

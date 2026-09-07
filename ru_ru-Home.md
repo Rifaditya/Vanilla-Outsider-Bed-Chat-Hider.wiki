@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **Отказ от ответственности за исходный код**: Документация в этой вики отражает **текущее состояние исходного кода в репозитории**, которое может включать недавние невыпущенные коммиты или функции в разработке.
 
 ---
 
@@ -27,24 +27,24 @@
 
 ## 🌟 Главная - Feature Matrix
 
-| Feature | Description | Link |
+| Функция | Описание | Ссылка |
 | :--- | :--- | :--- |
-| **🎛️ Интерфейс экрана сна** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[Интерфейс экрана сна\|ru_ru-Bed-Screen-UI-and-Layout]] |
-| **🛡️ Видимость чата и блокировка ввода** | 4-Point Input Interception & Gating | [[Видимость чата и блокировка ввода\|ru_ru-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 Синергия с True Sleep** | Cinematic Sleep & Celestial Views | [[Синергия с True Sleep\|ru_ru-True-Sleep-Synergy]] |
-| **🧠 Сохранение состояния сессии** | In-Memory Session Toggle State | [[Сохранение состояния сессии\|ru_ru-Session-State-Persistence]] |
-| **⚡ Архитектура без зависимостей** | Standalone Execution (No Fabric API needed) | [[Архитектура без зависимостей\|ru_ru-Zero-Dependency-Design]] |
-| **🛡️ Совместимость версий** | ModVersionGuard & Knot Safety | [[Совместимость версий\|ru_ru-Version-Compatibility]] |
-| **🚀 Производительность и рендеринг** | Zero-Tick Overhead & GPU Savings | [[Производительность и рендеринг\|ru_ru-Performance-and-Rendering]] |
+| **🎛️ Интерфейс экрана сна** | Математика интерфейса ($W/2 - 100$, $98\text{px}$, зазор $4\text{px}$) | [[Интерфейс экрана сна\|ru_ru-Bed-Screen-UI-and-Layout]] |
+| **🛡️ Видимость чата и блокировка ввода** | 4-точечный перехват ввода и шлюз | [[Видимость чата и блокировка ввода\|ru_ru-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 Синергия с True Sleep** | Кинематографичный сон и небесные виды | [[Синергия с True Sleep\|ru_ru-True-Sleep-Synergy]] |
+| **🧠 Сохранение состояния сессии** | Состояние сессии переключателя в памяти | [[Сохранение состояния сессии\|ru_ru-Session-State-Persistence]] |
+| **⚡ Архитектура без зависимостей** | Автономная работа (Fabric API не требуется) | [[Архитектура без зависимостей\|ru_ru-Zero-Dependency-Design]] |
+| **🛡️ Совместимость версий** | ModVersionGuard и безопасность Knot | [[Совместимость версий\|ru_ru-Version-Compatibility]] |
+| **🚀 Производительность и рендеринг** | Нулевая нагрузка на тики и экономия GPU | [[Производительность и рендеринг\|ru_ru-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 Демонстрационное видео
+* [Демонстрационное видео на YouTube](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 Навигация
 
 * [[Совместимость версий|ru_ru-Version-Compatibility]]
 * [[Интерфейс экрана сна|ru_ru-Bed-Screen-UI-and-Layout]]

@@ -1,21 +1,21 @@
 # ⚙️ Konfigurasi & Pengaturan
 
-| Parameter | Specification |
+| Parameter | Spesifikasi |
 | :--- | :--- |
-| **Configuration Files** | `0` Disk Files (`config/` folder untouched) |
-| **Configuration GUI** | None needed (Plug-and-play in-bed toggle) |
-| **State Persistence Model** | In-Memory Session Storage (`BedChatHiderClient.hideChat`) |
-| **ModMenu Integration** | Displayed in mod list with metadata (no config screen needed) |
+| **File Konfigurasi** | `0` File Disk (Folder `config/` tidak disentuh) |
+| **GUI Konfigurasi** | Tidak diperlukan (Tombol praktis di tempat tidur) |
+| **Model Persistensi Status** | Penyimpanan Sesi dalam Memori (`BedChatHiderClient.hideChat`) |
+| **Integrasi ModMenu** | Ditampilkan dalam daftar mod dengan metadata (tidak perlu layar konfigurasi) |
 
 ---
 
 ## 📌 Zero-Configuration Architecture
 
-Bed Chat Hider is built on a **zero-configuration** philosophy:
-* No complex TOML, JSON, or YAML configuration files to maintain.
-* No need to edit files before playing; simply launch the game, enter a bed, and click the button.
-* Your toggle choice remains active throughout your entire game session.
+Bed Chat Hider dibangun berdasarkan filosofi **tanpa konfigurasi**:
+* Tidak ada file konfigurasi TOML, JSON, atau YAML yang rumit untuk dikelola.
+* Tidak perlu mengedit file sebelum bermain; cukup luncurkan game, masuk ke tempat tidur, dan klik tombol.
+* Pilihan toggle Anda tetap aktif sepanjang seluruh sesi permainan Anda.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Persistensi Status Sesi|id_id-Session-State-Persistence]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Persistensi Status Sesi|id_id-Session-State-Persistence]] | [[Desain Tanpa Dependensi|id_id-Zero-Dependency-Design]]

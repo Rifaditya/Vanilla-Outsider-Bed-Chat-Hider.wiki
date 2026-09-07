@@ -1,23 +1,23 @@
 # 🚀 Rendimiento y Optimización de Renderizado
 
-| Metric | Measured Impact |
+| Métrica | Impacto medido |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **Sobrecarga de ticks** | $0.000\text{ ms/tick}$ (sin oyentes de ticks ni trabajadores de fondo) |
+| **Tiempo de renderizado** | Reducción neta (aprox. $-0.05\text{ ms/fotograma}$ con chat oculto) |
+| **Asignaciones de memoria por tick** | $0\text{ bytes/tick}$ (cero asignaciones en ruta activa) |
+| **Uso de memoria Heap** | $< 1\text{ KB}$ de memoria estática |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ Por qué ocultar el chat mejora el rendimiento al dormir
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+En Minecraft vainilla, cada cuadro renderizado al dormir obliga al cliente a:
+1. Extraer los glifos de texto de todo el búfer visible del historial de chat.
+2. Rasterizar el cuadrilátero de fondo oscuro semitransparente para el cuadro de edición.
+3. Renderizar sugerencias de comandos y animaciones del cursor.
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+Al interceptar `extractRenderState` y cancelar el renderizado de `ChatScreen` cuando está oculto, Bed Chat Hider omite por completo estas llamadas de dibujo, lo que resulta en un gráfico de fotogramas más limpio y menor carga en la GPU.
 
 ---
 
-*Related Pages*: [[Inicio|es_es-Home]] | [[Visibilidad del Chat y Bloqueo de Entrada|es_es-Chat-Visibility-and-Input-Blocking]] | [[Arquitectura y Análisis de Mixins|es_es-Architecture-and-Mixins]]
+*Páginas relacionadas*: [[Inicio|es_es-Home]] | [[Visibilidad del Chat y Bloqueo de Entrada|es_es-Chat-Visibility-and-Input-Blocking]] | [[Arquitectura y Análisis de Mixins|es_es-Architecture-and-Mixins]]

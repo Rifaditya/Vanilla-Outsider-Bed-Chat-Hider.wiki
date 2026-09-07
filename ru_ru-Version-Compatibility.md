@@ -1,29 +1,29 @@
 # 🧭 Совместимость версий
 
-| Technical Parameter | Specification |
+| Технический параметр | Спецификация |
 | :--- | :--- |
-| **Minecraft Release Era** | **Modern Sovereign Era (`MC 26.2+`)** |
-| **Target Version Dependency** | `minecraft: >=26.2-` (Open-Ended Forward Compatible) |
+| **Эра Minecraft** | **Современная суверенная эра (`MC 26.2+`)** |
+| **Зависимость целевой версии** | `minecraft: >=26.2-` (открытая совместимость вперед) |
 | **Fabric Loader Requirement** | `fabricloader: >=0.16.9` |
-| **Java Development Kit** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
-| **Runtime Dependencies** | **Zero Runtime Dependencies** (Fabric API NOT required) |
-| **Build Tooling** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
-| **Active Version Policy** | **1 JAR for 1 Version** (Current active release focus) |
+| **Комплект разработки Java** | `Java 25+` (`release = 25`, Eclipse Adoptium Hotspot) |
+| **Зависимости во время выполнения** | **Ноль зависимостей** (Fabric API НЕ требуется) |
+| **Инструменты сборки** | Loom 1.15+ / Gradle 9.3+ (`--no-daemon`) |
+| **Политика активных версий** | **1 JAR на 1 версию** (фокус на текущем активном релизе) |
 
 ---
 
-## 📌 Sovereign Era Version Policy
+## 📌 Политика версий суверенной эры
 
-Vanilla Outsider: Bed Chat Hider adheres strictly to the **1 JAR for 1 Version** development standard:
-* Active development and bug fixes are focused exclusively on the latest target release drop (`Minecraft 26.2+`).
-* When a major new annual drop is released (e.g. 26.3), the older version branch is cleanly archived without legacy backport cycles.
-* Thanks to open-ended bounds (`>=26.2-`), compatible point releases run seamlessly without requiring artificial mod updates.
+Vanilla Outsider: Bed Chat Hider строго придерживается стандарта разработки **1 JAR на 1 версию**:
+* Активная разработка и исправления ошибок сосредоточены исключительно на последнем выпуске (`Minecraft 26.2+`).
+* При выходе нового крупного ежегодного выпуска (например, 26.3), ветка старой версии аккуратно архивируется без циклов обратного портирования.
+* Благодаря открытым границам (`>=26.2-`), совместимые точечные выпуски работают без необходимости искусственных обновлений мода.
 
 ---
 
 ## 🛡️ ModVersionGuard Architecture
 
-To protect world saves and guarantee crash-free startup, Bed Chat Hider includes zero-dependency runtime class verification:
+Для защиты сохранений мира и гарантии запуска без сбоев Bed Chat Hider включает проверку классов во время выполнения без внешних зависимостей:
 
 ```
                   [ Game Launch / Mod Init ]
@@ -50,13 +50,13 @@ To protect world saves and guarantee crash-free startup, Bed Chat Hider includes
 ModVersionGuard.checkClass("Bed Chat Hider", "net.minecraft.client.gui.screens.ChatScreen");
 ```
 
-If an incompatible game runtime is detected, execution halts safely with an explicit ASCII diagnostic banner rather than causing silent chunk corruption or cryptic bytecode crashes.
+Если обнаружена несовместимая среда выполнения игры, работа безопасно останавливается с понятным диагностическим баннером ASCII вместо скрытого повреждения чанков.
 
 ---
 
 ## 📊 Compatibility Matrix
 
-| Minecraft Version | Mod Release | Fabric Loader | Java Target | Fabric API Runtime | Support Status |
+| Версия Minecraft | Релиз мода | Fabric Loader | Целевая Java | Fabric API во время выполнения | Статус поддержки |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **26.2** | `1.0.4+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟢 **Active / Supported** |
 | **26.2** | `1.0.3+26.2` | `0.19.3+` | `Java 25` | **Not Required** | 🟡 Archived |
@@ -66,4 +66,4 @@ If an incompatible game runtime is detected, execution halts safely with an expl
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Архитектура без зависимостей|ru_ru-Zero-Dependency-Design]] | [[Настройка среды разработки и сборка|ru_ru-Developer-Setup-and-Building]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Архитектура без зависимостей|ru_ru-Zero-Dependency-Design]] | [[Настройка среды разработки и сборка|ru_ru-Developer-Setup-and-Building]]

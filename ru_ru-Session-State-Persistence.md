@@ -1,12 +1,12 @@
 # 🧠 Сохранение состояния сессии
 
-| Parameter | Technical Details |
+| Параметр | Технические детали |
 | :--- | :--- |
-| **Storage Mechanism** | Static In-Memory Field (`BedChatHiderClient.hideChat`) |
+| **Механизм хранения** | Статическое поле в памяти (`BedChatHiderClient.hideChat`) |
 | **Data Type** | `boolean` (Default: `false`) |
-| **Disk Footprint** | $0\text{ bytes}$ (No JSON / NBT files generated) |
-| **Session Lifetime** | Persists across all bed entries during current game launch |
-| **Reset Trigger** | Full game client restart |
+| **Размер на диске** | $0\text{ байт}$ (файлы JSON / NBT не создаются) |
+| **Время жизни сессии** | Сохраняется при каждом сне в течение текущего запуска игры |
+| **Триггер сброса** | Полный перезапуск клиента игры |
 
 ---
 
@@ -29,10 +29,10 @@
 
 ## 💡 Why Zero-Disk Persistence?
 
-1. **Zero Disk I/O Overhead**: Eliminates unnecessary file reads/writes on every sleep cycle.
-2. **Zero Corruption Risk**: No config file to become corrupted, desynchronized, or locked by filesystem errors.
-3. **Session Agility**: Players can adjust their preference dynamically per gaming session without hunting through config folders.
+1. **Нулевая нагрузка на ввод-вывод диска**: Исключает ненужные операции чтения и записи при каждом цикле сна.
+2. **Нулевой риск повреждения**: Нет файла конфигурации, который мог бы повредиться, рассинхронизироваться или заблокироваться файловой системой.
+3. **Гибкость сессии**: Игроки могут динамически настраивать свои предпочтения для каждой игровой сессии без поиска в папках конфигурации.
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Конфигурация и настройки|ru_ru-Configuration]] | [[Архитектура без зависимостей|ru_ru-Zero-Dependency-Design]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Конфигурация и настройки|ru_ru-Configuration]] | [[Архитектура без зависимостей|ru_ru-Zero-Dependency-Design]]

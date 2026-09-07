@@ -1,23 +1,23 @@
 # 🚀 性能开销与渲染优化
 
-| Metric | Measured Impact |
+| 性能指标 | 实测影响 |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **Tick 计算开销** | $0.000\text{ ms/tick}$ (无任何 Tick 监听器或后台工作线程) |
+| **帧渲染耗时** | 净耗时缩短 (隐藏聊天框时约减少 $-0.05\text{ ms/frame}$) |
+| **单 Tick 内存分配** | $0\text{ bytes/tick}$ (热路径零分配) |
+| **堆内存占用** | $< 1\text{ KB}$ 静态内存 |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ 为什么隐藏聊天框能提升睡眠性能
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+在原版 Minecraft 中，睡眠期间渲染的每一帧都会强制客户端：
+1. 提取整个可见聊天历史缓冲区的文字字形。
+2. 光栅化输入框的半透明暗色背景四边形。
+3. 渲染指令补全建议与光标闪烁动画。
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+通过拦截 `extractRenderState` 并在隐藏时取消 `ChatScreen` 渲染，Bed Chat Hider 完全绕过了这些绘制调用，从而在睡眠期间获得更纯净的帧图表并减轻 GPU 文本渲染负担！
 
 ---
 
-*Related Pages*: [[首页面板|zh_cn-Home]] | [[聊天可见性与输入拦截|zh_cn-Chat-Visibility-and-Input-Blocking]] | [[代码架构与 Mixin 注入剖析|zh_cn-Architecture-and-Mixins]]
+*相关页面*: [[首页面板|zh_cn-Home]] | [[聊天可见性与输入拦截|zh_cn-Chat-Visibility-and-Input-Blocking]] | [[代码架构与 Mixin 注入剖析|zh_cn-Architecture-and-Mixins]]

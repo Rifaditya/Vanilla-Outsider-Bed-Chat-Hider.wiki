@@ -1,6 +1,6 @@
 # 🛡️ 聊天可见性与输入拦截
 
-| Parameter | Technical Details |
+| 参数 | 技术规格 |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`ChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/ChatScreenMixin.java) |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔄 State Machine Lifecycle
+## 🔄 状态机生命周期演进
 
 ```
                  [ User Clicks 'Hide Chat' ]
@@ -32,20 +32,20 @@
 
 ---
 
-## 🛡️ 4-Point Input Interception Breakdown
+## 🛡️ 四点输入拦截机制详解
 
-When chat is hidden, `ChatScreenMixin` intercepts 4 critical input pathways to prevent background ghost typing or accidental link clicking:
+当聊天框隐藏时，`ChatScreenMixin` 拦截 4 个关键输入路径，以防止后台幽灵输入或误触链接：
 
-| Intercepted Method | Vanilla Behavior | Bed Chat Hider Action (When Hidden) | Result |
+| 拦截方法 | 原版行为 | 隐藏时的模组操作 | 结果 |
 | :--- | :--- | :--- | :--- |
-| `extractRenderState` | Renders chat background, history text, and command suggestions. | Invokes `super.extractRenderState` and executes `ci.cancel()`. | Chat text and background box are completely invisible. |
-| `keyPressed` | Types characters into `input`, autocompletes commands, cycles history. | Returns `cir.setReturnValue(super.keyPressed(event))`. | Typing and arrow cycling are disabled; `Escape` closes screen normally. |
-| `mouseClicked` | Clicks chat text URLs, suggestions, or chat log selection. | Returns `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Chat selection disabled; GUI buttons (`Leave Bed`, `Show Chat`) work cleanly. |
-| `mouseScrolled` | Scrolls chat log history up and down. | Returns `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Log scrolling disabled; screen remains static. |
+| `extractRenderState` | 渲染聊天背景、历史记录文本与指令建议。 | 调用 `super.extractRenderState` 并执行 `ci.cancel()`。 | 聊天文本与背景框完全不可见。 |
+| `keyPressed` | 向 `input` 输入字符、自动补全指令、轮换历史。 | 返回 `cir.setReturnValue(super.keyPressed(event))`。 | 禁用文本输入与方向键历史轮换；`Escape` 正常关闭界面。 |
+| `mouseClicked` | 点击聊天文本中的 URL、建议选项或选中文本。 | 返回 `cir.setReturnValue(super.mouseClicked(event, doubleClick))`。 | 禁用聊天交互；界面原生按钮（`离开床`、`显示聊天`）正常工作。 |
+| `mouseScrolled` | 上下滚动聊天历史记录。 | 返回 `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`。 | 禁用日志滚动；界面保持静止。 |
 
 ---
 
-## 💻 Source Code Verification
+## 💻 源代码审查与验证
 
 ```java
 // Sourced from ChatScreenMixin.java
@@ -67,4 +67,4 @@ private void onKeyPressed(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
 
 ---
 
-*Related Pages*: [[首页面板|zh_cn-Home]] | [[睡眠界面布局与坐标计算|zh_cn-Bed-Screen-UI-and-Layout]] | [[代码架构与 Mixin 注入剖析|zh_cn-Architecture-and-Mixins]]
+*相关页面*: [[首页面板|zh_cn-Home]] | [[睡眠界面布局与坐标计算|zh_cn-Bed-Screen-UI-and-Layout]] | [[代码架构与 Mixin 注入剖析|zh_cn-Architecture-and-Mixins]]

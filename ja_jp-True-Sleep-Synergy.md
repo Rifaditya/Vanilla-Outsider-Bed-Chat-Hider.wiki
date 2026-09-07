@@ -1,39 +1,39 @@
 # 🌌 True Sleepとの相乗効果
 
-| Parameter | Technical Details |
+| パラメータ | 技術的仕様 |
 | :--- | :--- |
-| **Companion Mod** | **Vanilla Outsider: True Sleep** |
-| **Mod Synergy Type** | Celestial Visual De-cluttering & Time-Lapse Panorama |
-| **Platform Link** | [True Sleep on Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
-| **Sidedness** | Client-Only (Bed Chat Hider) + Server/Client (True Sleep) |
+| **連携 Mod** | **Vanilla Outsider: True Sleep** |
+| **Mod シナジータイプ** | 天体描画の視覚的整理とパノラマタイムラプス |
+| **プラットフォームリンク** | [Modrinth の True Sleep](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
+| **実行サイド** | クライアント専用 (Bed Chat Hider) + サーバー/クライアント両対応 (True Sleep) |
 
 ---
 
-## 🌟 The Vision of Vanilla Outsider Sleeping
+## 🌟 Vanilla Outsider が描く睡眠のビジョン
 
-In Vanilla Minecraft, sleeping instantly fast-forwards the world while dimming the screen with a heavy black vignette and cluttering the view with the chat log and command input box.
+バニラ Minecraft では、睡眠を取ると世界時間が一瞬で早送りされると同時に、濃い黒のビネットで画面が暗くなり、チャットログとコマンド入力ボックスで視界が遮られます。
 
-When combining **Bed Chat Hider** with **True Sleep**:
-1. **True Sleep** accelerates time smoothly, simulating real astronomical celestial movement (sun setting, stars rotating, moon tracking across the sky, rain clouds rolling past).
-2. **Bed Chat Hider** clears the chat overlay, providing an uninterrupted cinematic window into the nighttime world!
+**Bed Chat Hider** と **True Sleep** を組み合わせると：
+1. **True Sleep** が時間を滑らかに加速し、本物の天体運行（日没、星の回転、月軌道、流れる雨雲）をシミュレートします。
+2. **Bed Chat Hider** がチャットオーバーレイを取り除き、遮るもののない夜の世界のシネマティックパノラマを提供します！
 
 ---
 
-## 🖼️ Comparative Sleep Experience
+## 🖼️ 睡眠体験の視覚的比較
 
-| Configuration | Sleep Visual Appearance | Chat Visibility | Aesthetic Quality |
+| 構成 | 睡眠時の視覚効果 | チャットの可視性 | デザイン品質 |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Minecraft** | Black vignette fade, static freeze | Chat box visible | Standard Functional |
-| **Bed Chat Hider (Alone)** | Black vignette fade, static freeze | **Chat box hidden** | Clean Functional |
-| **Bed Chat Hider + True Sleep** | **Crystal clear sky, live time-lapse** | **Chat box hidden** | 🌟 **Cinematic Masterpiece** |
+| **バニラ Minecraft** | 黒いビネットフェード、静止画面 | チャット欄表示 | 標準的機能 |
+| **Bed Chat Hider 単体** | 黒いビネットフェード、静止画面 | **チャット非表示** | クリーンで実用的 |
+| **Bed Chat Hider + True Sleep** | **透き通る夜空、リアルタイムタイムラプス** | **チャット非表示** | 🌟 **映画のような傑作** |
 
 ---
 
 ## 📸 Media Comparison
 
-* **With True Sleep & Chat Hidden**: Complete clarity of the nighttime sky and landscape.
-* **Without True Sleep & Chat Hidden**: Clean vanilla dark sleep background with zero chat obstruction.
+* **True Sleep 併用かつチャット非表示**：夜空と風景の完全な透明度と没入感。
+* **True Sleep なし・チャット非表示のみ**：文字の邪魔が一切ない、すっきりとしたバニラの暗い睡眠背景。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[パフォーマンスと描画最適化|ja_jp-Performance-and-Rendering]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[ベッド画面UIとレイアウト|ja_jp-Bed-Screen-UI-and-Layout]] | [[パフォーマンスと描画最適化|ja_jp-Performance-and-Rendering]]

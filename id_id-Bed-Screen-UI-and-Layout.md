@@ -1,12 +1,12 @@
 # 🎛️ Tata Letak UI Layar Tempat Tidur
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.InBedChatScreen` |
 | **Superclass** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`InBedChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/InBedChatScreenMixin.java) |
-| **Injection Point** | `@Inject(method = "init", at = @At("TAIL"))` |
-| **Button Width** | $98\text{ px}$ (Left: Leave Bed, Right: Toggle Chat) |
+| **Titik Injeksi** | `@Inject(method = "init", at = @At("TAIL"))` |
+| **Lebar Tombol** | $98\text{ px}$ (Kiri: Tinggalkan Tempat Tidur, Kanan: Toggle Obrolan) |
 | **Button Height** | $20\text{ px}$ |
 | **Button Gap** | $4\text{ px}$ |
 | **Vertical Anchor** | $Y = H - 40\text{ px}$ |
@@ -14,22 +14,22 @@
 
 ---
 
-## 🎮 Player Interaction Workflow
+## 🎮 Alur Interaksi Pemain
 
-When a player enters a bed:
-1. Minecraft opens `InBedChatScreen`.
-2. By default in vanilla, a single wide **Leave Bed** button ($200\text{px}$ wide) sits at screen bottom.
-3. Bed Chat Hider dynamically resizes the **Leave Bed** button to $98\text{px}$ and adds a matching $98\text{px}$ **Hide Chat** / **Show Chat** button next to it.
-4. Clicking the toggle button flips the in-memory state, immediately refreshing all widgets without closing the screen or waking the player up.
+Saat pemain berbaring di tempat tidur:
+1. Minecraft membuka layar `InBedChatScreen`.
+2. Secara default di vanilla, satu tombol lebar **Tinggalkan Tempat Tidur** (lebar $200\text{px}$) berada di bagian bawah layar.
+3. Bed Chat Hider secara dinamis mengubah ukuran tombol **Tinggalkan Tempat Tidur** menjadi $98\text{px}$ dan menambahkan tombol serupa $98\text{px}$ **Sembunyikan Obrolan** / **Tampilkan Obrolan** di sebelahnya.
+4. Mengklik tombol toggle akan membalikkan status di memori, seketika menyegarkan semua widget tanpa menutup layar atau membangunkan pemain.
 
 ---
 
-## 📐 Coordinate Geometry & Split Math
+## 📐 Geometri Koordinat & Matematika Pemisahan
 
-Vanilla Minecraft calculates the single button position as:
+Minecraft Vanilla menghitung posisi tombol tunggal sebagai berikut:
 $$X_{\text{vanilla}} = \frac{W}{2} - 100, \quad \text{Width} = 200, \quad Y = H - 40$$
 
-Bed Chat Hider decomposes this $200\text{px}$ span into a symmetrical dual-button cluster with a $4\text{px}$ center divide:
+Bed Chat Hider memecah rentang $200\text{px}$ ini menjadi kluster dua tombol simetris dengan pemisah tengah $4\text{px}$:
 
 $$\text{Leave Bed Button: } X_1 = \frac{W}{2} - 100, \quad \text{Width}_1 = 98, \quad Y_1 = H - 40$$
 $$\text{Center Gap: } \Delta X = 4\text{ px}$$
@@ -39,9 +39,9 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 🖼️ Visual ASCII Screen Layout
+## 🖼️ Tata Letak Layar Visual ASCII
 
-### Vanilla Sleep Screen:
+### Layar Tidur Vanilla:
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -53,7 +53,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Visible):
+### Layar Tidur Bed Chat Hider (Obrolan Terlihat):
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -65,7 +65,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Hidden):
+### Layar Tidur Bed Chat Hider (Obrolan Tersembunyi):
 ```
 +-------------------------------------------------------------+
 |                                                             |
@@ -78,7 +78,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 💻 Technical Code Implementation
+## 💻 Implementasi Kode Teknis
 
 ```java
 // Sourced from InBedChatScreenMixin.java
@@ -104,4 +104,4 @@ private void onInit(CallbackInfo ci) {
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Visibilitas Obrolan & Pemblokiran Input|id_id-Chat-Visibility-and-Input-Blocking]] | [[Arsitektur & Analisis Mixin|id_id-Architecture-and-Mixins]]

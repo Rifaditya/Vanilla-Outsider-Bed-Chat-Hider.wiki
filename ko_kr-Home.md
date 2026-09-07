@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **저장소 소스 코드 안내**: 본 위키의 기술 문서는 **저장소의 현재 소스 코드 상태**를 반영하고 있으며, CurseForge 및 Modrinth의 공개 빌드 이전의 최신 미출시 커밋이나 개발 중인 기능을 포함할 수 있습니다.
 
 ---
 
@@ -27,24 +27,24 @@ Vanilla Outsider: Bed Chat Hider 공식 기술 문서에 오신 것을 환영합
 
 ## 🌟 홈 - Feature Matrix
 
-| Feature | Description | Link |
+| 주요 기능 | 설명 | 링크 |
 | :--- | :--- | :--- |
-| **🎛️ 침대 화면 UI 및 레이아웃** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[침대 화면 UI 및 레이아웃\|ko_kr-Bed-Screen-UI-and-Layout]] |
-| **🛡️ 채팅 가시성 및 입력 차단** | 4-Point Input Interception & Gating | [[채팅 가시성 및 입력 차단\|ko_kr-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 True Sleep과의 시너지** | Cinematic Sleep & Celestial Views | [[True Sleep과의 시너지\|ko_kr-True-Sleep-Synergy]] |
-| **🧠 세션 상태 유지** | In-Memory Session Toggle State | [[세션 상태 유지\|ko_kr-Session-State-Persistence]] |
-| **⚡ 무의존성 architecture** | Standalone Execution (No Fabric API needed) | [[무의존성 architecture\|ko_kr-Zero-Dependency-Design]] |
-| **🛡️ 버전 호환성** | ModVersionGuard & Knot Safety | [[버전 호환성\|ko_kr-Version-Compatibility]] |
-| **🚀 성능 및 렌더링 최적화** | Zero-Tick Overhead & GPU Savings | [[성능 및 렌더링 최적화\|ko_kr-Performance-and-Rendering]] |
+| **🎛️ 침대 화면 UI 및 레이아웃** | UI 좌표 수학 ($W/2 - 100$, $98\text{px}$, $4\text{px}$ 간격) | [[침대 화면 UI 및 레이아웃\|ko_kr-Bed-Screen-UI-and-Layout]] |
+| **🛡️ 채팅 가시성 및 입력 차단** | 4개 지점 입력 가로채기 및 게이팅 | [[채팅 가시성 및 입력 차단\|ko_kr-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 True Sleep과의 시너지** | 시네마틱 수면 및 아름다운 천체 뷰 | [[True Sleep과의 시너지\|ko_kr-True-Sleep-Synergy]] |
+| **🧠 세션 상태 유지** | 메모리 내 세션 토글 상태 유지 | [[세션 상태 유지\|ko_kr-Session-State-Persistence]] |
+| **⚡ 무의존성 architecture** | 단독 실행 (Fabric API 불필요) | [[무의존성 architecture\|ko_kr-Zero-Dependency-Design]] |
+| **🛡️ 버전 호환성** | ModVersionGuard 및 Knot 클래스 로딩 안전성 | [[버전 호환성\|ko_kr-Version-Compatibility]] |
+| **🚀 성능 및 렌더링 최적화** | 틱 부하 0% 및 GPU 렌더링 절약 | [[성능 및 렌더링 최적화\|ko_kr-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 소개 영상
+* [YouTube 시연 영상](https://youtu.be/jk0l7DBCTGM)
 
 ---
 
-## 📚 Navigation
+## 📚 목차 안내
 
 * [[버전 호환성|ko_kr-Version-Compatibility]]
 * [[침대 화면 UI 및 레이아웃|ko_kr-Bed-Screen-UI-and-Layout]]

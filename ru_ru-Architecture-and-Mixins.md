@@ -1,6 +1,6 @@
 # 🧩 Архитектура и Mixin-инъекции
 
-| Parameter | Technical Details |
+| Параметр | Технические детали |
 | :--- | :--- |
 | **Root Package** | `net.vanillaoutsider.bedchathider` |
 | **Mixin Configuration** | `vanilla-outsider-bed-chat-hider.mixins.json` |
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Class Architecture Overview
+## 🏛️ Обзор архитектуры классов
 
 ```
                         [ BedChatHiderClient ]
@@ -21,36 +21,36 @@
        (Widget & Layout Injection)        (Input & Render Gating)
                   │                               │
                   ▼                               ▼
-     Reposition 'Leave Bed' &             Bypass chat rendering,
-     Inject 'Hide Chat' Button            keys, clicks, and scroll
+     Перемещение 'Встать с постели' и кнопка 'Скрыть чат' Обход рендеринга чата, клавиш, кликов и колесика
+     
 ```
 
 ---
 
-## 🔍 Detailed Mixin Injection Inventory
+## 🔍 Подробный реестр инъекций Mixin
 
 ### 1. `InBedChatScreenMixin` (`InBedChatScreen.class`)
-* **Target Method**: `init()`
-* **Injection Point**: `@At("TAIL")`
-* **Actions**:
-  - Resizes `leaveBedButton` from $200\text{px}$ to $98\text{px}$ at $X = W/2 - 100$.
-  - Adds toggle `Button` of $98\text{px}$ at $X = W/2 + 2, Y = H - 40$.
-  - Synchronizes `input` visibility and focus state via `bedchathider$updateChatState()`.
+* **Целевой метод**: `init()`
+* **Точка внедрения**: `@At("TAIL")`
+* **Действия**:
+  - Изменяет размер `leaveBedButton` с $200\text{px}$ до $98\text{px}$ в позиции $X = W/2 - 100$.
+  - Добавляет кнопку-переключатель `Button` размером $98\text{px}$ в позиции $X = W/2 + 2, Y = H - 40$.
+  - Синхронизирует видимость поля `input` и фокус через `bedchathider$updateChatState()`.
 
 ### 2. `ChatScreenMixin` (`ChatScreen.class`)
-* **Target Method 1**: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
+* **Целевой метод** 1: `extractRenderState(GuiGraphicsExtractor, int, int, float, CallbackInfo)`
   - `@At("HEAD")`, `cancellable = true`
-  - When `hideChat` is true on `InBedChatScreen`: calls `super.extractRenderState` and cancels `ChatScreen` rendering.
-* **Target Method 2**: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
+  - Когда `hideChat` равен true в `InBedChatScreen`: вызывает `super.extractRenderState` и отменяет рендеринг `ChatScreen`.
+* **Целевой метод** 2: `keyPressed(KeyEvent, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.keyPressed(event)` to disable chat typing and arrow navigation.
-* **Target Method 3**: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
+  - Перенаправляет на `super.keyPressed(event)` для блокировки ввода текста и стрелок.
+* **Целевой метод** 3: `mouseClicked(MouseButtonEvent, boolean, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseClicked(event, doubleClick)` to disable clicking chat URLs.
-* **Target Method 4**: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
+  - Перенаправляет на `super.mouseClicked(event, doubleClick)` для блокировки кликов по ссылкам чата.
+* **Целевой метод** 4: `mouseScrolled(double, double, double, double, CallbackInfoReturnable<Boolean>)`
   - `@At("HEAD")`, `cancellable = true`
-  - Re-routes to `super.mouseScrolled(x, y, scrollX, scrollY)` to disable log scrolling.
+  - Перенаправляет на `super.mouseScrolled(x, y, scrollX, scrollY)` для блокировки прокрутки журнала чата.
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Интерфейс экрана сна|ru_ru-Bed-Screen-UI-and-Layout]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Интерфейс экрана сна|ru_ru-Bed-Screen-UI-and-Layout]] | [[Видимость чата и блокировка ввода|ru_ru-Chat-Visibility-and-Input-Blocking]]

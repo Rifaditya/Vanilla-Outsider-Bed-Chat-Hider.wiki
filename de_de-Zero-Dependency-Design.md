@@ -1,21 +1,21 @@
 # ⚡ Null-Abhängigkeiten-Design
 
-| Parameter | Technical Details |
+| Parameter | Technische Details |
 | :--- | :--- |
 | **Runtime Dependencies** | **Zero Runtime Dependencies** (`fabricloader: >=0.16.9`, `minecraft: >=26.2-`, `java: >=25`) |
-| **Fabric API at Runtime** | **Not Required** (Removed in v1.0.2) |
-| **JAR File Size** | Minimal footprint (~528 KB) |
-| **Modpack Mod Count** | Standalone plug-and-play |
+| **Fabric-API zur Laufzeit** | **Nicht erforderlich** (entfernt in v1.0.2) |
+| **JAR-Dateigröße** | Minimaler Platzbedarf (~528 KB) |
+| **Modpack-Mod-Anzahl** | Eigenständiges Plug-and-Play |
 
 ---
 
-## 🎯 The Philosophy of Zero Runtime Dependencies
+## 🎯 Die Philosophie der Null-Laufzeitabhängigkeiten
 
-Many quality-of-life mods unnecessarily depend on heavy runtime library bundles. Bed Chat Hider achieves complete functionality using only vanilla Minecraft GUI classes and standard Fabric Loader entrypoints:
-1. **Zero Version Conflicts**: No crashes caused by mismatched Fabric API sub-module versions.
-2. **Instant Loading**: Zero dependency graph resolution delay during client initialization.
-3. **Universal Modpack Fit**: Can be dropped into any client instance regardless of installed mod framework versions.
+Viele Quality-of-Life-Mods hängen unnötigerweise von schweren Bibliotheksbündeln ab. Bed Chat Hider erreicht die volle Funktionalität ausschließlich mit Vanilla-Minecraft-GUI-Klassen und Standard-Fabric-Loader-Einstiegspunkten:
+1. **Keine Versionskonflikte**: Keine Abstürze durch nicht übereinstimmende Fabric-API-Untermodulversionen.
+2. **Sofortiges Laden**: Keine Verzögerung bei der Auflösung des Abhängigkeitsgraphen während der Client-Initialisierung.
+3. **Universelle Modpack-Passform**: Kann in jede Client-Instanz eingefügt werden, unabhängig von Mod-Framework-Versionen.
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Versionskompatibilität|de_de-Version-Compatibility]] | [[Entwickler-Setup & Build-Anleitung|de_de-Developer-Setup-and-Building]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Versionskompatibilität|de_de-Version-Compatibility]] | [[Entwickler-Setup & Build-Anleitung|de_de-Developer-Setup-and-Building]]

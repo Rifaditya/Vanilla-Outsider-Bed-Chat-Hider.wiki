@@ -1,19 +1,19 @@
 # 🏆 Kemajuan (Advancements)
 
-| Parameter | Policy & Scope |
+| Parameter | Kebijakan & Cakupan |
 | :--- | :--- |
-| **Custom Advancements** | `0` JSON Criteria Registered |
-| **Vanilla Milestone Integration** | Fully preserves `minecraft:adventure/sleep_in_bed` |
-| **Progression Impact** | Zero disruption to vanilla or modpack advancement trees |
+| **Kemajuan Kustom** | `0` Kriteria JSON Terdaftar |
+| **Integrasi Milestone Vanilla** | Sepenuhnya mempertahankan `minecraft:adventure/sleep_in_bed` |
+| **Dampak Kemajuan** | Nol gangguan pada bagan kemajuan vanilla atau modpack |
 
 ---
 
-## 📌 Absence Policy & Vanilla Progression
+## 📌 Kebijakan Ketiadaan & Kemajuan Vanilla
 
-Bed Chat Hider does NOT inject custom advancement JSONs:
-* The mod modifies only screen widget presentation and does not intercept player sleep statistics or criteria triggers.
-* Earning the vanilla **"Sweet Dreams"** advancement (`minecraft:adventure/sleep_in_bed`) triggers normally the first time you sleep in a bed.
+Bed Chat Hider TIDAK menginjeksi file JSON kemajuan khusus:
+* Mod hanya mengubah presentasi widget layar dan tidak mengintersepsi statistik tidur pemain atau pemicu kriteria.
+* Memperoleh kemajuan vanilla **"Mimpi Indah"** (`minecraft:adventure/sleep_in_bed`) terpicu secara normal saat pertama kali tidur di tempat tidur.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Aturan Game (GameRules)|id_id-GameRules]] | [[Konfigurasi & Pengaturan|id_id-Configuration]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Aturan Game (GameRules)|id_id-GameRules]] | [[Konfigurasi & Pengaturan|id_id-Configuration]]

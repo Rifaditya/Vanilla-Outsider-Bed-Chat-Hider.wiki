@@ -1,12 +1,12 @@
 # 🎛️ Bett-Bildschirm UI & Layout
 
-| Parameter | Technical Details |
+| Parameter | Technische Details |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.InBedChatScreen` |
 | **Superclass** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`InBedChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/InBedChatScreenMixin.java) |
-| **Injection Point** | `@Inject(method = "init", at = @At("TAIL"))` |
-| **Button Width** | $98\text{ px}$ (Left: Leave Bed, Right: Toggle Chat) |
+| **Injektionspunkt** | `@Inject(method = "init", at = @At("TAIL"))` |
+| **Schaltflächenbreite** | $98\text{ px}$ (Links: Bett verlassen, Rechts: Chat umschalten) |
 | **Button Height** | $20\text{ px}$ |
 | **Button Gap** | $4\text{ px}$ |
 | **Vertical Anchor** | $Y = H - 40\text{ px}$ |
@@ -14,22 +14,22 @@
 
 ---
 
-## 🎮 Player Interaction Workflow
+## 🎮 Spieler-Interaktionsablauf
 
-When a player enters a bed:
-1. Minecraft opens `InBedChatScreen`.
-2. By default in vanilla, a single wide **Leave Bed** button ($200\text{px}$ wide) sits at screen bottom.
-3. Bed Chat Hider dynamically resizes the **Leave Bed** button to $98\text{px}$ and adds a matching $98\text{px}$ **Hide Chat** / **Show Chat** button next to it.
-4. Clicking the toggle button flips the in-memory state, immediately refreshing all widgets without closing the screen or waking the player up.
+Wenn sich ein Spieler ins Bett legt:
+1. Minecraft öffnet den `InBedChatScreen`.
+2. Standardmäßig befindet sich im Vanilla-Spiel am unteren Bildschirmrand eine einzelne breite Schaltfläche **Bett verlassen** (Breite $200\text{px}$).
+3. Bed Chat Hider passt die Schaltfläche **Bett verlassen** dynamisch auf $98\text{px}$ an und fügt daneben eine passende $98\text{px}$-Schaltfläche **Chat ausblenden** / **Chat anzeigen** hinzu.
+4. Ein Klick auf die Umschalt-Schaltfläche ändert den Status im Arbeitsspeicher und aktualisiert sofort alle Widgets, ohne den Bildschirm zu schließen oder den Spieler zu wecken.
 
 ---
 
-## 📐 Coordinate Geometry & Split Math
+## 📐 Koordinatengeometrie & Aufteilungsmathematik
 
-Vanilla Minecraft calculates the single button position as:
+Vanilla-Minecraft berechnet die Position der einzelnen Schaltfläche wie folgt:
 $$X_{\text{vanilla}} = \frac{W}{2} - 100, \quad \text{Width} = 200, \quad Y = H - 40$$
 
-Bed Chat Hider decomposes this $200\text{px}$ span into a symmetrical dual-button cluster with a $4\text{px}$ center divide:
+Bed Chat Hider teilt diese $200\text{px}$-Spanne in zwei symmetrische Schaltflächen mit einer mittleren Lücke von $4\text{px}$ auf:
 
 $$\text{Leave Bed Button: } X_1 = \frac{W}{2} - 100, \quad \text{Width}_1 = 98, \quad Y_1 = H - 40$$
 $$\text{Center Gap: } \Delta X = 4\text{ px}$$
@@ -39,9 +39,9 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 🖼️ Visual ASCII Screen Layout
+## 🖼️ Visuelles ASCII-Bildschirmlayout
 
-### Vanilla Sleep Screen:
+### Vanilla-Schlafbildschirm:
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -53,7 +53,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Visible):
+### Bed Chat Hider-Schlafbildschirm (Chat sichtbar):
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -65,7 +65,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Hidden):
+### Bed Chat Hider-Schlafbildschirm (Chat ausgeblendet):
 ```
 +-------------------------------------------------------------+
 |                                                             |
@@ -78,7 +78,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 💻 Technical Code Implementation
+## 💻 Technische Code-Implementierung
 
 ```java
 // Sourced from InBedChatScreenMixin.java
@@ -104,4 +104,4 @@ private void onInit(CallbackInfo ci) {
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Chat-Sichtbarkeit & Eingabeblockierung|de_de-Chat-Visibility-and-Input-Blocking]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Chat-Sichtbarkeit & Eingabeblockierung|de_de-Chat-Visibility-and-Input-Blocking]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]

@@ -1,12 +1,12 @@
 # 🎛️ 睡眠界面佈局與座標計算
 
-| Parameter | Technical Details |
+| 參數 | 技術規格 |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.InBedChatScreen` |
 | **Superclass** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`InBedChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/InBedChatScreenMixin.java) |
-| **Injection Point** | `@Inject(method = "init", at = @At("TAIL"))` |
-| **Button Width** | $98\text{ px}$ (Left: Leave Bed, Right: Toggle Chat) |
+| **注入位置** | `@Inject(method = "init", at = @At("TAIL"))` |
+| **按鈕寬度** | $98\text{ px}$ (左側：離開床，右側：切換聊天) |
 | **Button Height** | $20\text{ px}$ |
 | **Button Gap** | $4\text{ px}$ |
 | **Vertical Anchor** | $Y = H - 40\text{ px}$ |
@@ -14,22 +14,22 @@
 
 ---
 
-## 🎮 Player Interaction Workflow
+## 🎮 玩家互動工作流程
 
-When a player enters a bed:
-1. Minecraft opens `InBedChatScreen`.
-2. By default in vanilla, a single wide **Leave Bed** button ($200\text{px}$ wide) sits at screen bottom.
-3. Bed Chat Hider dynamically resizes the **Leave Bed** button to $98\text{px}$ and adds a matching $98\text{px}$ **Hide Chat** / **Show Chat** button next to it.
-4. Clicking the toggle button flips the in-memory state, immediately refreshing all widgets without closing the screen or waking the player up.
+當玩家躺在床上時：
+1. Minecraft 開啟 `InBedChatScreen` 介面。
+2. 原版預設在螢幕底部顯示一個單獨且較寬的 **離開床** 按鈕（寬度 $200\text{px}$）。
+3. Bed Chat Hider 動態將 **離開床** 按鈕調整為 $98\text{px}$，並在其旁邊新增相稱的 $98\text{px}$ **隱藏聊天** / **顯示聊天** 切換按鈕。
+4. 點擊切換按鈕會翻轉記憶體狀態，立即重新整理所有元件，無需關閉介面或喚醒玩家。
 
 ---
 
-## 📐 Coordinate Geometry & Split Math
+## 📐 座標幾何與分割數學公式
 
-Vanilla Minecraft calculates the single button position as:
+原版 Minecraft 單一按鈕位置計算公式如下：
 $$X_{\text{vanilla}} = \frac{W}{2} - 100, \quad \text{Width} = 200, \quad Y = H - 40$$
 
-Bed Chat Hider decomposes this $200\text{px}$ span into a symmetrical dual-button cluster with a $4\text{px}$ center divide:
+Bed Chat Hider 將此 $200\text{px}$ 跨度分解為帶有 $4\text{px}$ 居中間隙的對稱雙按鈕組：
 
 $$\text{Leave Bed Button: } X_1 = \frac{W}{2} - 100, \quad \text{Width}_1 = 98, \quad Y_1 = H - 40$$
 $$\text{Center Gap: } \Delta X = 4\text{ px}$$
@@ -39,9 +39,9 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 🖼️ Visual ASCII Screen Layout
+## 🖼️ 螢幕佈局 ASCII 示意圖
 
-### Vanilla Sleep Screen:
+### 原版睡眠螢幕：
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -53,7 +53,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Visible):
+### Bed Chat Hider 睡眠螢幕 (聊天框可見)：
 ```
 +-------------------------------------------------------------+
 | [Chat Log Overlay Area]                                     |
@@ -65,7 +65,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 +-------------------------------------------------------------+
 ```
 
-### Bed Chat Hider Sleep Screen (Chat Hidden):
+### Bed Chat Hider 睡眠螢幕 (聊天框隱藏)：
 ```
 +-------------------------------------------------------------+
 |                                                             |
@@ -78,7 +78,7 @@ $$\text{Total Span: } W_1 + \Delta X + W_2 = 98 + 4 + 98 = 200\text{ px}$$
 
 ---
 
-## 💻 Technical Code Implementation
+## 💻 核心技術程式碼實現
 
 ```java
 // Sourced from InBedChatScreenMixin.java
@@ -104,4 +104,4 @@ private void onInit(CallbackInfo ci) {
 
 ---
 
-*Related Pages*: [[首頁面板|zh_tw-Home]] | [[聊天可見性與輸入攔截|zh_tw-Chat-Visibility-and-Input-Blocking]] | [[程式碼架構與 Mixin 注入剖析|zh_tw-Architecture-and-Mixins]]
+*相關頁面*: [[首頁面板|zh_tw-Home]] | [[聊天可見性與輸入攔截|zh_tw-Chat-Visibility-and-Input-Blocking]] | [[程式碼架構與 Mixin 注入剖析|zh_tw-Architecture-and-Mixins]]

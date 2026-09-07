@@ -1,19 +1,19 @@
 # 🏆 Avanços e Conquistas
 
-| Parameter | Policy & Scope |
+| Parâmetro | Política e escopo |
 | :--- | :--- |
-| **Custom Advancements** | `0` JSON Criteria Registered |
-| **Vanilla Milestone Integration** | Fully preserves `minecraft:adventure/sleep_in_bed` |
-| **Progression Impact** | Zero disruption to vanilla or modpack advancement trees |
+| **Avanços personalizados** | `0` critérios JSON registrados |
+| **Integração com marcos vanilla** | Preserva totalmente `minecraft:adventure/sleep_in_bed` |
+| **Impacto na progressão** | Zero interferência nas árvores de avanços vanilla ou de modpacks |
 
 ---
 
-## 📌 Absence Policy & Vanilla Progression
+## 📌 Política de ausência e progressão vanilla
 
-Bed Chat Hider does NOT inject custom advancement JSONs:
-* The mod modifies only screen widget presentation and does not intercept player sleep statistics or criteria triggers.
-* Earning the vanilla **"Sweet Dreams"** advancement (`minecraft:adventure/sleep_in_bed`) triggers normally the first time you sleep in a bed.
+O Bed Chat Hider NÃO injeta arquivos JSON de avanços personalizados:
+* O mod altera apenas a apresentação dos widgets de tela e não intercepta as estatísticas de sono do jogador ou os gatilhos de critérios.
+* Conquistar o avanço vanilla **"Bons sonhos"** (`minecraft:adventure/sleep_in_bed`) é acionado normalmente na primeira vez que você dorme.
 
 ---
 
-*Related Pages*: [[Início|pt_br-Home]] | [[Regras de Jogo (GameRules)|pt_br-GameRules]] | [[Configuração e Ajustes|pt_br-Configuration]]
+*Páginas relacionadas*: [[Início|pt_br-Home]] | [[Regras de Jogo (GameRules)|pt_br-GameRules]] | [[Configuração e Ajustes|pt_br-Configuration]]

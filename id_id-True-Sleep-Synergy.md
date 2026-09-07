@@ -1,39 +1,39 @@
 # 🌌 Sinergi dengan True Sleep
 
-| Parameter | Technical Details |
+| Parameter | Rincian Teknis |
 | :--- | :--- |
-| **Companion Mod** | **Vanilla Outsider: True Sleep** |
-| **Mod Synergy Type** | Celestial Visual De-cluttering & Time-Lapse Panorama |
-| **Platform Link** | [True Sleep on Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
-| **Sidedness** | Client-Only (Bed Chat Hider) + Server/Client (True Sleep) |
+| **Mod Pendamping** | **Vanilla Outsider: True Sleep** |
+| **Tipe Sinergi Mod** | Pembersihan Visual Langit & Panorama Time-Lapse |
+| **Tautan Platform** | [True Sleep di Modrinth](https://modrinth.com/mod/vanilla-outsider-true-sleep) |
+| **Sisi Eksekusi** | Hanya Klien (Bed Chat Hider) + Server/Klien (True Sleep) |
 
 ---
 
-## 🌟 The Vision of Vanilla Outsider Sleeping
+## 🌟 Visi Tidur Vanilla Outsider
 
-In Vanilla Minecraft, sleeping instantly fast-forwards the world while dimming the screen with a heavy black vignette and cluttering the view with the chat log and command input box.
+Di Minecraft Vanilla, tidur secara instan memajukan waktu dunia sambil menggelapkan layar dengan vignette hitam tebal dan mengacaukan pemandangan dengan log obrolan dan kotak input perintah.
 
-When combining **Bed Chat Hider** with **True Sleep**:
-1. **True Sleep** accelerates time smoothly, simulating real astronomical celestial movement (sun setting, stars rotating, moon tracking across the sky, rain clouds rolling past).
-2. **Bed Chat Hider** clears the chat overlay, providing an uninterrupted cinematic window into the nighttime world!
+Saat menggabungkan **Bed Chat Hider** dengan **True Sleep**:
+1. **True Sleep** mempercepat waktu dengan mulus, menyimulasikan pergerakan benda langit astronomis nyata (matahari terbenam, bintang berputar, pergerakan bulan, awan hujan berarak).
+2. **Bed Chat Hider** membersihkan overlay obrolan, memberikan jendela sinematik tanpa gangguan ke dunia malam!
 
 ---
 
-## 🖼️ Comparative Sleep Experience
+## 🖼️ Perbandingan Pengalaman Tidur
 
-| Configuration | Sleep Visual Appearance | Chat Visibility | Aesthetic Quality |
+| Konfigurasi | Tampilan Visual Tidur | Visibilitas Obrolan | Kualitas Estetika |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Minecraft** | Black vignette fade, static freeze | Chat box visible | Standard Functional |
-| **Bed Chat Hider (Alone)** | Black vignette fade, static freeze | **Chat box hidden** | Clean Functional |
-| **Bed Chat Hider + True Sleep** | **Crystal clear sky, live time-lapse** | **Chat box hidden** | 🌟 **Cinematic Masterpiece** |
+| **Minecraft Vanilla** | Vignette hitam memudar, layar statis | Kotak obrolan terlihat | Fungsional Standar |
+| **Hanya Bed Chat Hider** | Vignette hitam memudar, layar statis | **Obrolan tersembunyi** | Bersih & Fungsional |
+| **Bed Chat Hider + True Sleep** | **Langit jernih, time-lapse langsung** | **Obrolan tersembunyi** | 🌟 **Mahakarya Sinematik** |
 
 ---
 
 ## 📸 Media Comparison
 
-* **With True Sleep & Chat Hidden**: Complete clarity of the nighttime sky and landscape.
-* **Without True Sleep & Chat Hidden**: Clean vanilla dark sleep background with zero chat obstruction.
+* **Dengan True Sleep & Obrolan Tersembunyi**: Kejelasan total langit malam dan lanskap.
+* **Tanpa True Sleep & Obrolan Tersembunyi**: Latar belakang tidur gelap vanilla yang bersih tanpa halangan obrolan.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Performa & Optimasi Render|id_id-Performance-and-Rendering]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]] | [[Performa & Optimasi Render|id_id-Performance-and-Rendering]]

@@ -1,21 +1,21 @@
 # 📜 ゲームルール (GameRules)
 
-| Parameter | Policy & Scope |
+| パラメータ | 適用方針と範囲 |
 | :--- | :--- |
 | **Mod Category** | **Pure Client-Side Quality-of-Life Mod** |
-| **Registered Custom GameRules** | `0` (Zero server-side rules) |
-| **Server Interaction** | None (Client-local UI modification only) |
-| **Multiplayer Compatibility** | Fully compatible with 100% vanilla and modded servers |
+| **登録カスタム GameRules** | `0` (サーバーサイドのルールなし) |
+| **サーバーとのやり取り** | なし (クライアントローカルの UI 変更のみ) |
+| **マルチプレイ互換性** | 100% バニラおよび Mod サーバーと完全互換 |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 非実装方針と設計スコープ
 
-Bed Chat Hider intentionally registers **no custom GameRules**:
-* The mod operates purely inside the client's screen renderer (`InBedChatScreen` and `ChatScreen`).
-* Server gameplay rules regarding sleeping (such as `playersSleepingPercentage` or `doDaylightCycle`) remain 100% untouched and function normally.
-* Players can connect to any vanilla or modded dedicated server with Bed Chat Hider installed on their client without needing server-side support or permissions.
+Bed Chat Hider は意図的に**カスタム GameRules を一切登録しません**：
+* 本 Mod はクライアントの画面レンダラー内（`InBedChatScreen` および `ChatScreen`）でのみ動作します。
+* 睡眠に関するサーバーのゲームルール（`playersSleepingPercentage` や `doDaylightCycle` など）は 100% 変更されず、正常に機能します。
+* プレイヤーはクライアントに Bed Chat Hider を導入した状態で、サーバー側のサポートや権限を必要とせず、任意のバニラまたは Mod サーバーに接続できます。
 
 ---
 
-*Related Pages*: [[ホーム|ja_jp-Home]] | [[コマンドと設計方針|ja_jp-Commands]] | [[設定とゼロ構成設計|ja_jp-Configuration]]
+*関連ページ*: [[ホーム|ja_jp-Home]] | [[コマンドと設計方針|ja_jp-Commands]] | [[設定とゼロ構成設計|ja_jp-Configuration]]

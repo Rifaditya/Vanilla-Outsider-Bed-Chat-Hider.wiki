@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **Repository-Quellcode-Hinweis**: Die Dokumentation in diesem Wiki spiegelt den **aktuellen Stand des Quellcodes im Repository** wider, der neuere, noch unveröffentlichte Commits oder Entwicklungsfunktionen vor den offiziellen Builds enthalten kann.
 
 ---
 
@@ -27,20 +27,20 @@ Willkommen in der offiziellen technischen Dokumentation von Bed Chat Hider, entw
 
 ## 🌟 Startseite - Feature Matrix
 
-| Feature | Description | Link |
+| Funktion | Beschreibung | Link |
 | :--- | :--- | :--- |
-| **🎛️ Bett-Bildschirm UI & Layout** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[Bett-Bildschirm UI & Layout\|de_de-Bed-Screen-UI-and-Layout]] |
-| **🛡️ Chat-Sichtbarkeit & Eingabeblockierung** | 4-Point Input Interception & Gating | [[Chat-Sichtbarkeit & Eingabeblockierung\|de_de-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 Synergie mit True Sleep** | Cinematic Sleep & Celestial Views | [[Synergie mit True Sleep\|de_de-True-Sleep-Synergy]] |
-| **🧠 Sitzungszustand-Persistenz** | In-Memory Session Toggle State | [[Sitzungszustand-Persistenz\|de_de-Session-State-Persistence]] |
-| **⚡ Null-Abhängigkeiten-Design** | Standalone Execution (No Fabric API needed) | [[Null-Abhängigkeiten-Design\|de_de-Zero-Dependency-Design]] |
-| **🛡️ Versionskompatibilität** | ModVersionGuard & Knot Safety | [[Versionskompatibilität\|de_de-Version-Compatibility]] |
-| **🚀 Leistung & Rendering-Optimierung** | Zero-Tick Overhead & GPU Savings | [[Leistung & Rendering-Optimierung\|de_de-Performance-and-Rendering]] |
+| **🎛️ Bett-Bildschirm UI & Layout** | UI-Mathematik ($W/2 - 100$, $98\text{px}$, $4\text{px}$ Abstand) | [[Bett-Bildschirm UI & Layout\|de_de-Bed-Screen-UI-and-Layout]] |
+| **🛡️ Chat-Sichtbarkeit & Eingabeblockierung** | 4-Punkte-Eingabeabfangung & Filterung | [[Chat-Sichtbarkeit & Eingabeblockierung\|de_de-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 Synergie mit True Sleep** | Kinoreifer Schlaf & Himmelsansichten | [[Synergie mit True Sleep\|de_de-True-Sleep-Synergy]] |
+| **🧠 Sitzungszustand-Persistenz** | Sitzungsumschaltstatus im Arbeitsspeicher | [[Sitzungszustand-Persistenz\|de_de-Session-State-Persistence]] |
+| **⚡ Null-Abhängigkeiten-Design** | Eigenständige Ausführung (Keine Fabric-API erforderlich) | [[Null-Abhängigkeiten-Design\|de_de-Zero-Dependency-Design]] |
+| **🛡️ Versionskompatibilität** | ModVersionGuard & Knot-Klassensicherheit | [[Versionskompatibilität\|de_de-Version-Compatibility]] |
+| **🚀 Leistung & Rendering-Optimierung** | Keine Tick-Belastung & GPU-Einsparungen | [[Leistung & Rendering-Optimierung\|de_de-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 Showcase-Video
+* [YouTube Showcase-Video](https://youtu.be/jk0l7DBCTGM)
 
 ---
 

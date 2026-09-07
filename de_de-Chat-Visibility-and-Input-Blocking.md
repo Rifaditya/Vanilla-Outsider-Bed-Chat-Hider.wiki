@@ -1,6 +1,6 @@
 # 🛡️ Chat-Sichtbarkeit & Eingabeblockierung
 
-| Parameter | Technical Details |
+| Parameter | Technische Details |
 | :--- | :--- |
 | **Target Screen Class** | `net.minecraft.client.gui.screens.ChatScreen` |
 | **Mixin Handler** | [`ChatScreenMixin.java`](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/blob/main/src/main/java/net/vanillaoutsider/bedchathider/mixin/ChatScreenMixin.java) |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔄 State Machine Lifecycle
+## 🔄 Zustandsautomaten-Lebenszyklus
 
 ```
                  [ User Clicks 'Hide Chat' ]
@@ -32,20 +32,20 @@
 
 ---
 
-## 🛡️ 4-Point Input Interception Breakdown
+## 🛡️ Aufschlüsselung der 4-Punkte-Eingabeabfangung
 
-When chat is hidden, `ChatScreenMixin` intercepts 4 critical input pathways to prevent background ghost typing or accidental link clicking:
+Wenn der Chat ausgeblendet ist, fängt `ChatScreenMixin` 4 kritische Eingabepfade ab, um versehentliche Eingaben oder Klicks auf Links zu verhindern:
 
-| Intercepted Method | Vanilla Behavior | Bed Chat Hider Action (When Hidden) | Result |
+| Abgefangene Methode | Vanilla-Verhalten | Mod-Aktion bei Ausblendung | Ergebnis |
 | :--- | :--- | :--- | :--- |
-| `extractRenderState` | Renders chat background, history text, and command suggestions. | Invokes `super.extractRenderState` and executes `ci.cancel()`. | Chat text and background box are completely invisible. |
-| `keyPressed` | Types characters into `input`, autocompletes commands, cycles history. | Returns `cir.setReturnValue(super.keyPressed(event))`. | Typing and arrow cycling are disabled; `Escape` closes screen normally. |
-| `mouseClicked` | Clicks chat text URLs, suggestions, or chat log selection. | Returns `cir.setReturnValue(super.mouseClicked(event, doubleClick))`. | Chat selection disabled; GUI buttons (`Leave Bed`, `Show Chat`) work cleanly. |
-| `mouseScrolled` | Scrolls chat log history up and down. | Returns `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))`. | Log scrolling disabled; screen remains static. |
+| `extractRenderState` | Rendert Chat-Hintergrund, Verlaufstext und Befehlsvorschläge. | Ruft `super.extractRenderState` auf und führt `ci.cancel()` aus. | Chat-Text und Hintergrundbox sind vollständig unsichtbar. |
+| `keyPressed` | Schreibt Zeichen in `input`, vervollständigt Befehle, durchblättert Verlauf. | Gibt `cir.setReturnValue(super.keyPressed(event))` zurück. | Tippen und Pfeiltasten deaktiviert; `Escape` schließt Bildschirm normal. |
+| `mouseClicked` | Klickt auf Chat-URLs, Vorschläge oder Chat-Auswahl. | Gibt `cir.setReturnValue(super.mouseClicked(event, doubleClick))` zurück. | Chat-Auswahl deaktiviert; GUI-Schaltflächen (`Bett verlassen`, `Chat anzeigen`) funktionieren einwandfrei. |
+| `mouseScrolled` | Scrollt den Chat-Verlauf nach oben und unten. | Gibt `cir.setReturnValue(super.mouseScrolled(x, y, scrollX, scrollY))` zurück. | Verlauf-Scrollen deaktiviert; Bildschirm bleibt statisch. |
 
 ---
 
-## 💻 Source Code Verification
+## 💻 Quellcode-Verifizierung
 
 ```java
 // Sourced from ChatScreenMixin.java
@@ -67,4 +67,4 @@ private void onKeyPressed(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
 
 ---
 
-*Related Pages*: [[Startseite|de_de-Home]] | [[Bett-Bildschirm UI & Layout|de_de-Bed-Screen-UI-and-Layout]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]
+*Verwandte Seiten*: [[Startseite|de_de-Home]] | [[Bett-Bildschirm UI & Layout|de_de-Bed-Screen-UI-and-Layout]] | [[Architektur & Mixin-Analyse|de_de-Architecture-and-Mixins]]

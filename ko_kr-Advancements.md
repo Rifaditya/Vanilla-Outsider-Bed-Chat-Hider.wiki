@@ -1,19 +1,19 @@
 # 🏆 발전 과제
 
-| Parameter | Policy & Scope |
+| 매개변수 | 정책 및 적용 범위 |
 | :--- | :--- |
-| **Custom Advancements** | `0` JSON Criteria Registered |
-| **Vanilla Milestone Integration** | Fully preserves `minecraft:adventure/sleep_in_bed` |
-| **Progression Impact** | Zero disruption to vanilla or modpack advancement trees |
+| **커스텀 발전 과제** | `0`개 JSON 기준 등록됨 |
+| **바닐라 발전 과제 연동** | `minecraft:adventure/sleep_in_bed` 완전 유지 |
+| **진행도 영향** | 바닐라 또는 모드팩 발전 과제 트리에 지장 없음 |
 
 ---
 
-## 📌 Absence Policy & Vanilla Progression
+## 📌 비등록 정책 및 바닐라 진행 연동
 
-Bed Chat Hider does NOT inject custom advancement JSONs:
-* The mod modifies only screen widget presentation and does not intercept player sleep statistics or criteria triggers.
-* Earning the vanilla **"Sweet Dreams"** advancement (`minecraft:adventure/sleep_in_bed`) triggers normally the first time you sleep in a bed.
+Bed Chat Hider는 커스텀 발전 과제 JSON을 주입하지 않습니다:
+* 이 모드는 화면 위젯 표시만 수정하며 플레이어 수면 통계나 발전 과제 조건 트리거를 가로채지 않습니다.
+* 침대에서 처음 잘 때 바닐라 **"달콤한 꿈"** 발전 과제(`minecraft:adventure/sleep_in_bed`)가 정상적으로 달성됩니다.
 
 ---
 
-*Related Pages*: [[홈|ko_kr-Home]] | [[게임 규칙 (GameRules)|ko_kr-GameRules]] | [[설정 및 무구성 설계|ko_kr-Configuration]]
+*관련 페이지*: [[홈|ko_kr-Home]] | [[게임 규칙 (GameRules)|ko_kr-GameRules]] | [[설정 및 무구성 설계|ko_kr-Configuration]]

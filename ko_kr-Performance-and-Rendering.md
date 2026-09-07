@@ -1,23 +1,23 @@
 # 🚀 성능 및 렌더링 최적화
 
-| Metric | Measured Impact |
+| 성능 지표 | 측정된 영향 |
 | :--- | :--- |
-| **Tick Overhead** | $0.000\text{ ms/tick}$ (No ticking listeners or background workers) |
-| **Frame Render Time** | Net Reduction ($pprox -0.05\text{ ms/frame}$ when chat is hidden) |
-| **Per-Tick Memory Allocations** | $0\text{ bytes/tick}$ (Zero allocation hot path) |
-| **Heap Memory Usage** | $< 1\text{ KB}$ static memory |
+| **틱 오버헤드** | $0.000\text{ ms/tick}$ (틱 리스너 또는 백그라운드 작업 없음) |
+| **프레임 렌더링 시간** | 순 감소 (채팅 숨김 시 약 $-0.05\text{ ms/frame}$ 감소) |
+| **틱당 메모리 할당** | $0\text{ bytes/tick}$ (핫 패스 제로 할당) |
+| **힙 메모리 사용량** | $< 1\text{ KB}$ 정적 메모리 |
 
 ---
 
-## ⚡ Why Hiding Chat Improves Sleeping Performance
+## ⚡ 채팅 숨기기가 수면 성능을 향상시키는 이유
 
-In vanilla Minecraft, every frame rendered while sleeping forces the client to:
-1. Extract text glyphs for the entire visible chat history buffer.
-2. Rasterize the semi-transparent dark background quad for the edit box.
-3. Render command suggestions and cursor animations.
+바닐라 Minecraft에서는 수면 중 렌더링되는 모든 프레임마다 클라이언트에 다음 작업이 강제됩니다:
+1. 표시되는 전체 채팅 기록 버퍼의 텍스트 글리프를 추출합니다.
+2. 입력 상자의 반투명한 어두운 배경 사각형을 래스터화합니다.
+3. 명령어 추천 및 커서 애니메이션을 렌더링합니다.
 
-By intercepting `extractRenderState` and canceling `ChatScreen` rendering when hidden, Bed Chat Hider bypasses these draw calls completely, resulting in a cleaner frame graph and reduced GPU text rendering workload during sleep!
+`extractRenderState`를 가로채고 숨김 상태일 때 `ChatScreen` 렌더링을 취소함으로써 Bed Chat Hider는 이러한 그리기 호출을 완전히 우회하여 더 깨끗한 프레임 그래프와 감소된 GPU 부하를 제공합니다!
 
 ---
 
-*Related Pages*: [[홈|ko_kr-Home]] | [[채팅 가시성 및 입력 차단|ko_kr-Chat-Visibility-and-Input-Blocking]] | [[아키텍처 및 Mixin 분석|ko_kr-Architecture-and-Mixins]]
+*관련 페이지*: [[홈|ko_kr-Home]] | [[채팅 가시성 및 입력 차단|ko_kr-Chat-Visibility-and-Input-Blocking]] | [[아키텍처 및 Mixin 분석|ko_kr-Architecture-and-Mixins]]

@@ -1,20 +1,20 @@
 # 💬 Команды и политика отсутствия
 
-| Parameter | Policy & Scope |
+| Параметр | Политика и область |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **Система команд** | Зарегистрировано `0` команд Brigadier |
+| **Взаимодействие пользователя** | Прямая графическая кнопка в постели (`ButtonBuilder`) |
+| **Требуются права оператора** | Нет (`Level 0` - стандартный игрок клиента) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Политика отсутствия и область проектирования
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider НЕ регистрирует никаких команд через слэш (`/bedchathider` или подобные):
+* Команды требуют ввода с клавиатуры, который намеренно отключается во время сна при скрытом чате.
+* Все взаимодействие легко осуществляется через графические кнопки в постели (**Скрыть чат** / **Показать чат**).
+* Ноль зарегистрированных команд сохраняет дерево автодополнения клиента чистым и предотвращает сетевые накладные расходы.
 
 ---
 
-*Related Pages*: [[Главная|ru_ru-Home]] | [[Игровые правила (GameRules)|ru_ru-GameRules]] | [[Интерфейс экрана сна|ru_ru-Bed-Screen-UI-and-Layout]]
+*Связанные страницы*: [[Главная|ru_ru-Home]] | [[Игровые правила (GameRules)|ru_ru-GameRules]] | [[Интерфейс экрана сна|ru_ru-Bed-Screen-UI-and-Layout]]

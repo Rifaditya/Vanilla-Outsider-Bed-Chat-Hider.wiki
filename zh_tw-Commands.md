@@ -1,20 +1,20 @@
 # 💬 指令與範圍政策
 
-| Parameter | Policy & Scope |
+| 參數 | 策略與生效範圍 |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **指令系統** | 註冊了 `0` 個 Brigadier 指令 |
+| **使用者互動方式** | 床上原生圖形按鈕 (`ButtonBuilder`) |
+| **所需 OP 權限** | 無 (`Level 0` - 普通客戶端玩家) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 缺省策略與設計範圍
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider 不會註冊任何斜線指令（如 `/bedchathider` 等）：
+* 指令需要鍵盤輸入，但在睡眠且聊天框隱藏時，鍵盤輸入被有意禁用以提供純淨沉浸體驗。
+* 所有互動均透過床上的原生圖形按鈕（**隱藏聊天** / **顯示聊天**）無縫完成。
+* 零指令註冊使客戶端自動補全語法樹保持清爽，並徹底杜絕網路封包開銷。
 
 ---
 
-*Related Pages*: [[首頁面板|zh_tw-Home]] | [[遊戲規則與範圍政策|zh_tw-GameRules]] | [[睡眠界面佈局與座標計算|zh_tw-Bed-Screen-UI-and-Layout]]
+*相關頁面*: [[首頁面板|zh_tw-Home]] | [[遊戲規則與範圍政策|zh_tw-GameRules]] | [[睡眠界面佈局與座標計算|zh_tw-Bed-Screen-UI-and-Layout]]

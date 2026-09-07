@@ -15,7 +15,7 @@
 
 ---
 
-> 📌 **Repository Source Disclaimer**: The documentation in this Wiki reflects the **current source code state in the repository**, which may include recent unreleased commits or developmental features ahead of public release builds on CurseForge and Modrinth.
+> 📌 **Avertissement relatif au code source** : La documentation de ce Wiki reflète **l'état actuel du code source dans le dépôt**, qui peut inclure des commits récents non publiés ou des fonctionnalités en cours de développement.
 
 ---
 
@@ -27,20 +27,20 @@ Bienvenue dans la documentation technique officielle de Bed Chat Hider, dévelop
 
 ## 🌟 Accueil - Feature Matrix
 
-| Feature | Description | Link |
+| Fonctionnalité | Description | Lien |
 | :--- | :--- | :--- |
-| **🎛️ Interface et Disposition du Lit** | UI Math ($W/2 - 100$, $98\text{px}$, $4\text{px}$ gap) | [[Interface et Disposition du Lit\|fr_fr-Bed-Screen-UI-and-Layout]] |
-| **🛡️ Visibilité du Chat et Blocage d'Entrée** | 4-Point Input Interception & Gating | [[Visibilité du Chat et Blocage d'Entrée\|fr_fr-Chat-Visibility-and-Input-Blocking]] |
-| **🌌 Synergie avec True Sleep** | Cinematic Sleep & Celestial Views | [[Synergie avec True Sleep\|fr_fr-True-Sleep-Synergy]] |
-| **🧠 Persistance de l'État de Session** | In-Memory Session Toggle State | [[Persistance de l'État de Session\|fr_fr-Session-State-Persistence]] |
-| **⚡ Conception Sans Dépendance** | Standalone Execution (No Fabric API needed) | [[Conception Sans Dépendance\|fr_fr-Zero-Dependency-Design]] |
-| **🛡️ Compatibilité des Versions** | ModVersionGuard & Knot Safety | [[Compatibilité des Versions\|fr_fr-Version-Compatibility]] |
-| **🚀 Performances et Rendu** | Zero-Tick Overhead & GPU Savings | [[Performances et Rendu\|fr_fr-Performance-and-Rendering]] |
+| **🎛️ Interface et Disposition du Lit** | Calculs d'interface ($W/2 - 100$, $98\text{px}$, espacement de $4\text{px}$) | [[Interface et Disposition du Lit\|fr_fr-Bed-Screen-UI-and-Layout]] |
+| **🛡️ Visibilité du Chat et Blocage d'Entrée** | Interception et filtrage des entrées sur 4 points | [[Visibilité du Chat et Blocage d'Entrée\|fr_fr-Chat-Visibility-and-Input-Blocking]] |
+| **🌌 Synergie avec True Sleep** | Sommeil cinématique et vue sur le ciel céleste | [[Synergie avec True Sleep\|fr_fr-True-Sleep-Synergy]] |
+| **🧠 Persistance de l'État de Session** | État de bascule en mémoire de session | [[Persistance de l'État de Session\|fr_fr-Session-State-Persistence]] |
+| **⚡ Conception Sans Dépendance** | Exécution autonome (sans Fabric API requise) | [[Conception Sans Dépendance\|fr_fr-Zero-Dependency-Design]] |
+| **🛡️ Compatibilité des Versions** | ModVersionGuard et sécurité du chargeur Knot | [[Compatibilité des Versions\|fr_fr-Version-Compatibility]] |
+| **🚀 Performances et Rendu** | Zéro impact sur les ticks et économie GPU | [[Performances et Rendu\|fr_fr-Performance-and-Rendering]] |
 
 ---
 
-## 🎥 Showcase Video
-* [YouTube Showcase Video](https://youtu.be/jk0l7DBCTGM)
+## 🎥 Vidéo de présentation
+* [Vidéo de présentation YouTube](https://youtu.be/jk0l7DBCTGM)
 
 ---
 

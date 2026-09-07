@@ -1,20 +1,20 @@
 # 💬 Perintah & Kebijakan Absensi
 
-| Parameter | Policy & Scope |
+| Parameter | Kebijakan & Cakupan |
 | :--- | :--- |
-| **Command System** | `0` Brigadier Commands Registered |
-| **User Interaction** | Direct In-Bed Graphical Button (`ButtonBuilder`) |
-| **Operator Permissions Required** | None (`Level 0` - Standard Client Player) |
+| **Sistem Perintah** | `0` Perintah Brigadier Terdaftar |
+| **Interaksi Pengguna** | Tombol Grafis Langsung di Tempat Tidur (`ButtonBuilder`) |
+| **Izin Operator Diperlukan** | Tidak ada (`Level 0` - Pemain Klien Standar) |
 
 ---
 
-## 📌 Absence Policy & Design Scope
+## 📌 Kebijakan Ketiadaan & Cakupan Desain
 
-Bed Chat Hider does NOT register any slash commands (`/bedchathider` or similar):
-* Commands require keyboard typing, which is intentionally disabled when sleeping and chat is hidden.
-* All interaction is handled seamlessly via the in-bed graphical buttons (**Hide Chat** / **Show Chat**).
-* Zero command registrations keeps the client autocomplete tree clean and prevents packet overhead.
+Bed Chat Hider TIDAK mendaftarkan perintah garis miring apa pun (`/bedchathider` atau serupa):
+* Perintah membutuhkan pengetikan keyboard, yang sengaja dinonaktifkan saat tidur dan obrolan disembunyikan.
+* Semua interaksi ditangani dengan mulus melalui tombol grafis di tempat tidur (**Sembunyikan Obrolan** / **Tampilkan Obrolan**).
+* Tanpa pendaftaran perintah menjaga pohon pelengkapan otomatis klien tetap bersih dan mencegah beban paket jaringan.
 
 ---
 
-*Related Pages*: [[Beranda|id_id-Home]] | [[Aturan Game (GameRules)|id_id-GameRules]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]]
+*Halaman Terkait*: [[Beranda|id_id-Home]] | [[Aturan Game (GameRules)|id_id-GameRules]] | [[Tata Letak UI Layar Tempat Tidur|id_id-Bed-Screen-UI-and-Layout]]
